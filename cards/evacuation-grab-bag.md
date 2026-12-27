@@ -25,12 +25,12 @@ keywords:
   - shutoffs
   - meeting point
 map_categories:
+  - shelter
   - community_hub
   - place_of_worship
   - train_station
   - fuel
   - atm
-  - post_office
   - vet
 ---
 

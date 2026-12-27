@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - number: "111"
     service: "NHS 111"
-    when: "Severe food poisoning or dehydration"
+    when: "Food poisoning, persistent vomiting, or dehydration"
 summary: "How long fridge and freezer food stays safe in a power cut, what to eat first, and when to throw food away."
 keywords:
   - fridge

@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - number: "999"
     service: "Ambulance"
-    when: "Electric shock, spinal injury, open fracture, or head red flags"
+    when: "Electric shock, spinal injury, open fracture, or head injury warning signs"
   - number: "111"
     service: "NHS 111"
     when: "Minor head bumps, bites, sprains, or wound advice"
@@ -57,7 +57,7 @@ map_categories:
 For minor bumps **with none of these warning signs**: hold a wrapped cold pack on the bump, rest, and **stay with a responsible adult for 24 hours** (call **111** if they vomit even once; do not drive yourself to A&E; avoid alcohol and sleeping pills).
 
 ## 2. Electric shock
-1. **High-voltage power lines (overhead or fallen cables)**: **Stay well back (at least 18 to 25 metres)** and call **999** — high-voltage electricity can jump through air; **never** approach with a broom or stick.
+1. **Power lines (overhead or fallen cables)**: **Stay well back** — at least **10 metres** from local cables, and **18 to 25 metres** from high-voltage overhead lines or pylons — and call **999**. High-voltage electricity can jump through air; **never** approach with a broom or stick.
 2. **Household mains shock**: **Do not touch the person** while they may still be touching the power source. Switch off the power straight away at the wall socket or the **main switch on the fuse box (consumer unit)**. Only if you cannot turn off household mains power, stand on dry insulating material (a rubber mat or thick dry book) and push the cable or person clear with a **dry wooden broom handle or plastic object**.
 3. Call **999** for any high-voltage shock, loss of consciousness, burns, or chest pain — even if they seem fine afterwards (hidden heart-rhythm risk).
 4. Once safe, check breathing and start **CPR** if needed. Cool any burns under cool running water for **20 minutes** — see [[first-aid-lifesaving|First Aid & CPR]].

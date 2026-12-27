@@ -25,7 +25,7 @@ keywords:
 map_categories:
   - community_hub
   - police
-  - post_office
+  - supermarket
   - hardware_diy
 ---
 
@@ -52,7 +52,7 @@ Keep a **battery or wind-up FM/AM radio** with spare batteries. During national 
 
 ## 3. Calling 999 when signal is weak
 - **Works on any network**: UK mobiles connect to **any available network** (EE, O2, Three, Vodafone) for **999** or **112** voice calls, even if your phone shows *"No Service"* or *"Emergency Calls Only"*.
-- **Emergency SMS** (for deaf, hard-of-hearing, or speech-impaired users): Pre-register in advance by texting `register` to **999**, then **reply `yes`** to the confirmation text. Note: Emergency SMS only works on your **home mobile network** (it cannot roam onto other networks).
+- **Emergency SMS** (for deaf, hard-of-hearing, or speech-impaired users): Pre-register in advance by texting `register` to [**999**](sms:999), then **reply `yes`** to the confirmation text. Note: Emergency SMS only works on your **home mobile network** (it cannot roam onto other networks).
 - **Silent Solution**: If you are in danger and cannot speak on a mobile, dial **999**, wait for the automated police prompt (about **20 seconds**), and press **55** when prompted so the operator transfers you to police. Pressing `55` does **not** automatically share your GPS location — stay on the line if safe.
 
 ## 4. Save battery and reach family

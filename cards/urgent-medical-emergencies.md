@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - number: "999"
     service: "Ambulance"
-    when: "Seizure over 5 min, severe asthma, meningitis signs, or drowning"
+    when: "Seizure over 5 min, severe asthma, unconscious hypo, serious poisoning, meningitis, or drowning"
   - number: "111"
     service: "NHS 111"
     when: "Urgent medical advice when not life-threatening"

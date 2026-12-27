@@ -30,6 +30,7 @@ keywords:
   - evacuation
   - 0345 988 1188
 map_categories:
+  - shelter
   - community_hub
   - place_of_worship
   - fire_station
@@ -40,7 +41,7 @@ map_categories:
 ## 1. Before water enters your home
 - Move family, pets, medicines, grab bag, documents, and valuables **upstairs** or onto high shelves.
 - Turn off **gas, electricity, and water** at the mains **only if it is safe** and you are not standing in water.
-- Fit flood barriers or sandbags across outside doors and airbricks (note: sandbags will not stop deep water once inside and must be treated as contaminated waste afterwards). Plug ground-floor sinks, baths, and toilets — weigh down toilet lids with a sandbag to reduce sewage backflow.
+- Fit flood barriers or sandbags across outside doors and airbricks (note: sandbags will not stop deep water getting indoors and must be treated as contaminated waste afterwards). Plug ground-floor sinks, baths, and toilets — weigh down toilet lids with a sandbag to reduce sewage backflow.
 - Move cars to higher ground while roads are still clear.
 - Check live flood warnings on Floodline **0345 988 1188** (Textphone **0345 602 6340**), or report blocked rivers and pollution to **0800 80 70 60**.
 

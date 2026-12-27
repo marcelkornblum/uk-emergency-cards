@@ -68,5 +68,5 @@ Keep indoor rooms at **at least 18 °C** for vulnerable people. If your heating 
 - **What to do**: Move to a cool place, lie down with legs raised, drink water or rehydration fluids, and cool skin with a wet sponge and fan.
 
 ### Heatstroke — call 999 straight away
-- **Signs**: Still unwell after **30 minutes** of cooling, **confusion**, **not sweating despite feeling hot** *(note: people can still sweat after heavy exercise)*, temperature **40 °C or higher**, fits, or unconsciousness.
+- **Signs**: Still unwell after **30 minutes** of cooling, **confusion**, **not sweating despite feeling hot** (note: people can still sweat after heavy exercise), temperature **40 °C or higher**, fits, or unconsciousness.
 - **What to do**: Call **999** straight away. Cool them fast with cold wet sheets or ice packs to the neck, armpits, and groin — once skin feels cool (about **38 °C**), replace wet sheets with a dry sheet. Put them in the recovery position if unconscious.

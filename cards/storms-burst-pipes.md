@@ -9,10 +9,10 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - number: "999"
     service: "Emergency Services"
-    when: "Collapsed structure, trapped person, or live cables"
+    when: "Collapsed structure, trapped person, or fallen/sparking power lines"
   - number: "105"
     service: "Power Cuts"
-    when: "Fallen or sparking power lines, or power cut"
+    when: "Power cut or damaged overhead lines"
 summary: "How to stay safe during high winds and the exact steps to follow if a water pipe bursts indoors."
 keywords:
   - storm
@@ -35,7 +35,7 @@ map_categories:
 ## 1. Storms and high winds
 - **Stay indoors** during peak gusts and keep away from windows and conservatories.
 - **Before the storm arrives**: Secure loose garden furniture, trampolines, bins, and ladders. Park cars away from large trees, walls, and fences. Close and latch internal doors and loft hatches.
-- **Avoid travel** unless essential. If you must drive, watch for fallen branches, exposed bridges, motorways, and high-sided vehicles. **Never** drive near fallen power lines — stay at least **10 metres clear** and call **105** or **999**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if it catches fire — land with **both feet together** and shuffle or hop at least **10 metres** clear without striding).
+- **Avoid travel** unless essential. If you must drive, watch for fallen branches, exposed bridges, motorways, and high-sided vehicles. **Never** drive near fallen power lines — stay at least **10 metres clear** (or **18 to 25 metres** for high-voltage overhead lines/pylons) and call **999** or **105**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if it catches fire — land with **both feet together** and shuffle or hop at least **10 metres** clear without striding).
 - **After the storm**: **Do not** climb onto wet roofs or touch damaged chimneys, loose tiles, or hanging branches. Wait for daylight and qualified tradespeople.
 
 ---

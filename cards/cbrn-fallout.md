@@ -50,7 +50,7 @@ map_categories:
 5. Blow your nose and wipe eyelids and ears gently with a damp cloth.
 
 ## 3. How long to stay inside (fallout decay times)
-Radioactive fallout loses strength quickly. Every time the hours multiply by 7, fallout drops to a tenth of its strength (for example, 1 hour -> 7 hours -> about 48 hours):
+Radioactive fallout loses strength quickly. Every time the hours multiply by 7, fallout drops to a tenth of its strength (for example, 1 hour → 7 hours → about 48 hours):
 
 | Time after release | Fallout strength | What to do |
 | :--- | :--- | :--- |

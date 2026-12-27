@@ -12,7 +12,10 @@ emergency_numbers:
     when: "Report a power cut or damaged power lines (free, 24/7)"
   - number: "999"
     service: "Emergency Services"
-    when: "Downed or sparking power lines (stay 10 m clear)"
+    when: "Downed or sparking power lines (stay at least 10 m clear)"
+  - number: "111"
+    service: "NHS 111"
+    when: "Medical equipment backup batteries running low (non-emergency)"
 summary: "How to report a power cut, protect appliances, save phone battery, and stay safe until electricity returns."
 keywords:
   - power cut
@@ -29,8 +32,7 @@ map_categories:
   - place_of_worship
   - fuel
   - hardware_diy
-  - atm
-  - post_office
+  - pharmacy
   - supermarket
 ---
 
@@ -43,7 +45,7 @@ map_categories:
 
 ## 2. Fallen power lines
 > [!CAUTION] Stay clear of fallen cables
-> Treat every fallen or low-hanging cable as **live**. Keep yourself, children, and pets at least **10 metres away**, warn others, and call **999** or **105**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if the car catches fire — land with **both feet together** and shuffle or hop at least **10 metres** clear without striding).
+> Treat every fallen or low-hanging cable as **live**. Keep yourself, children, and pets at least **10 metres away** (**18 to 25 metres** for high-voltage overhead lines or pylons), warn others, and call **999** or **105**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if the car catches fire — land with **both feet together** and shuffle or hop at least **10 metres** clear without striding).
 
 ## 3. Safe lighting and heating
 - Use **LED torches, head-torches, or battery lanterns**. Avoid candles if you can — they are a major cause of house fires during power cuts.

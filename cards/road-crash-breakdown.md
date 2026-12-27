@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - number: "999"
     service: "Emergency Services"
-    when: "Injury, trapped, or stuck in a live motorway lane"
+    when: "Anyone injured, trapped, or stopped in a live motorway lane"
   - number: "0300 123 5000"
     service: "National Highways"
     when: "Motorway or major A-road hazard"

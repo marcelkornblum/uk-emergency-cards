@@ -12,7 +12,10 @@ emergency_numbers:
     when: "Smell gas or suspected leak (free, 24/7)"
   - number: "999"
     service: "Ambulance"
-    when: "Unconscious, dizzy, or struggling to breathe"
+    when: "Chest pain, confusion, fits, unconscious, or struggling to breathe"
+  - number: "111"
+    service: "NHS 111"
+    when: "Suspected mild carbon monoxide poisoning"
 summary: "What to do straight away if you smell gas or your carbon monoxide alarm sounds."
 keywords:
   - gas leak

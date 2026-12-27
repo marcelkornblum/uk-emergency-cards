@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - number: "999"
     service: "Fire & Rescue"
-    when: "Call once safely outside — never go back in"
+    when: "Any fire — get out, stay out (or call if trapped)"
 summary: "Get out, stay out, call 999: escaping smoke, flat stay-put rules, trapped-in-room drill, and kitchen or electrical fires."
 keywords:
   - fire

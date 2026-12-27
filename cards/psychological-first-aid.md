@@ -51,17 +51,17 @@ map_categories:
 ## 1. Three steps to help someone in distress (LOOK — LISTEN — LINK)
 You do not need medical training to give practical, calm support during a crisis.
 
-### 1. LOOK
+### LOOK
 - Check **physical safety** first (shelter, warmth, injuries, drinking water).
 - Spot people with **urgent needs** — children separated from carers, older or disabled people, or anyone in severe shock or panic.
 
-### 2. LISTEN
+### LISTEN
 - Approach calmly, give your name, and ask what they need right now.
 - **Listen without pushing them to talk** about what happened (forcing people to relive trauma can make it worse).
 - Speak slowly and guide them through the **box breathing** or **5-4-3-2-1 grounding** steps at the top of this page if they are panicking or breathing fast.
 - Offer practical comfort: a warm drink, a blanket, a quiet space, or a phone charger.
 
-### 3. LINK
+### LINK
 - Help them reach **loved ones**, trusted **official updates**, and **basic services** (food, water, medical care).
 - Share **honest, plain facts**. Say *"I don't know yet, let's check the next radio bulletin"* instead of making promises you cannot keep.
 
@@ -69,7 +69,7 @@ You do not need medical training to give practical, calm support during a crisis
 - Keep children close to trusted adults and stick to simple **routines** (regular meals, bedtime, quiet games or reading).
 - Explain what is happening in **simple, honest words** suited to their age. Keep them away from graphic news or constant radio loops.
 - Give them a small, safe **job to help** (holding a torch, sorting snacks) so they feel more in control.
-- Reassure them that feeling scared or upset is normal and that the adults are working to keep them safe.
+- Reassure them that feeling scared or upset is normal and that the adults are working to keep them safe. Under-19s can also call Childline free on **0800 1111** at any time.
 
 ## 3. What not to do
 - **Do not** force someone to describe distressing events.

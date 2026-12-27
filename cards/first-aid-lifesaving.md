@@ -55,7 +55,8 @@ map_categories:
 3. Lift their **far knee** so the foot is flat on the floor, then pull the knee gently to roll them onto their side towards you.
 4. **Tilt their head back slightly** to keep the airway open. Adjust the hand under their cheek if needed, and check breathing every minute until help arrives.
 
-- **Babies (under 1 year)**: Do not roll them on the floor. Cradle the baby in your arms with their head tilted slightly downwards so fluids can drain safely.
+### Babies (under 1 year)
+Do not roll them on the floor. Cradle the baby in your arms with their head tilted slightly downwards so fluids can drain safely.
 
 ## 3. Adult, child and baby CPR
 ![[cpr-adult-chest-compression.png|Adult CPR chest compression: two interlocked hands positioned over the centre of the breastbone]]
@@ -76,9 +77,9 @@ map_categories:
   2. If still choking, give up to **5 tummy thrusts** (clench a fist above their belly button and below the ribcage, grasp it with your other hand, and pull sharply inwards and upwards). **If pregnant or you cannot reach around them**, give chest thrusts instead.
   3. Repeat **5 back blows and 5 thrusts**. Call **999** if still blocked after 1 cycle. **Never do a blind finger sweep** in the mouth. Start **CPR** if they become unresponsive. Always get a medical check after tummy thrusts.
 - **Babies (under 1 year) — NEVER use tummy thrusts**:
-  1. Lay the baby **face down along your forearm or thigh** with their head lower than their chest. Support their jaw (not their throat) and give up to **5 firm back slaps** between the shoulder blades.
+  1. Lay the baby **face down along your forearm or thigh** with their head lower than their chest. Support their jaw (not their throat) and give up to **5 firm back blows** between the shoulder blades.
   2. If still choking, turn them **face up along your forearm or thigh**. Give up to **5 chest thrusts** using **two fingers** in the centre of the chest, just below the nipple line.
-  3. Repeat **5 back slaps and 5 chest thrusts**. Call **999** if not cleared after 1 cycle. Start **CPR** if they become unresponsive.
+  3. Repeat **5 back blows and 5 chest thrusts**. Call **999** if not cleared after 1 cycle. Start **CPR** if they become unresponsive.
 
 ## 5. Severe bleeding and shock
 1. Call **999** straight away (use speakerphone or ask someone else to call) while **pressing firmly straight onto the wound** with a clean dressing or cloth (unless an object is stuck in it). If blood soaks through, **do not remove the first dressing** — put another on top and keep pressing.

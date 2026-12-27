@@ -7,6 +7,9 @@ source_name: "GOV.UK Be Ready, UKHSA & WHO"
 source_url: "https://beready.campaign.gov.uk/"
 last_verified: "2026-12-27"
 emergency_numbers:
+  - number: "999"
+    service: "Ambulance"
+    when: "Drowsy, confused, or unable to keep fluids down"
   - number: "111"
     service: "NHS 111"
     when: "Persistent vomiting, diarrhoea, or dehydration"
@@ -72,7 +75,8 @@ Use **only** plain, unscented household bleach containing **sodium hypochlorite*
 2. Add the drops from the table above (double the dose if the water is still slightly cloudy), stir well, and **wait at least 30 minutes** before drinking.
 3. Check for a **faint chlorine smell** after 30 minutes. If there is none, repeat the dose once and wait another **15 minutes**. If it **still** has no faint chlorine smell after the second wait, **throw the water away** and find another source.
 
-- **Water purification tablets** (such as Oasis or Aquatabs): Follow the exact litre ratio printed on the packet instead of bleach.
+### Water purification tablets
+Follow the exact litre ratio printed on the packet (such as Oasis or Aquatabs) instead of bleach.
 
 ## 5. Homemade oral rehydration drink (WHO recipe)
 Use for severe diarrhoea or vomiting when shop sachets (like Dioralyte) are not available:
