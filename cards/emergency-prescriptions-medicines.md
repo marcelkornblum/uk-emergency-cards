@@ -29,16 +29,14 @@ If you run out of a **vital regular medicine** (such as insulin, asthma inhalers
 - **Visit a local pharmacy directly**: A UK pharmacist can give you a short emergency supply of most regular prescription medicines if they can confirm your usual dose. Bring proof of your dose:
   - The **original medicine box or label** (or a photo of your repeat prescription or NHS App list) showing your name, medicine name, and exact dose.
   - Photo ID if you have it.
-- **Controlled drugs** (such as strong opioid painkillers, some ADHD medicines, or sedatives): Pharmacists face stricter legal limits. Call **111** so an out-of-hours doctor or pharmacist can issue an urgent prescription.
+- **Controlled drugs** (such as strong opioid painkillers, some ADHD medicines, or sedatives): **Do not use 111 online** — pharmacists legally cannot emergency-supply Schedule 2 or 3 controlled drugs. Call **111** so an out-of-hours doctor can arrange an urgent prescription.
 
 ## 2. Refrigerated medicines during a power cut
-Keep fridge doors **firmly shut**. An unopened fridge stays at a safe temperature (**2 to 8 °C**) for **up to 4 hours** — see [[food-fridge-freezer|Fridge, Freezer & Food Safety]].
+Keep fridge doors **firmly shut**. An unopened fridge stays at a safe temperature (**2 to 8 °C**) for **up to 4 hours** — see [[food-fridge-freezer|Fridge, Freezer & Food Safety]]. Register for your energy supplier's **Priority Services Register (PSR)** in advance if anyone relies on refrigerated medicines.
 
-| Medicine type | Room-temperature limit | Key safety rule |
-| :--- | :--- | :--- |
-| **Insulin (most UK types)** | **Up to 28 days** below **25 to 30 °C** (check the leaflet) | **Never freeze insulin.** Throw it away if frozen, or if clear insulin turns cloudy or clumped. |
-| **Adrenaline pens (EpiPen / Jext)** | Store at **room temperature** (**15 to 25 °C**) | **Never refrigerate or freeze.** Check the liquid looks clear through the window. |
-| **Liquid antibiotics, injected specialist medicines (biologics), eye drops, vaccines** | Varies from hours to days | Check the leaflet or call **111** or a pharmacist before use if warmed above **8 °C** for more than **4 hours**. |
+- **Insulin (most UK types)**: Usually safe **up to 28 days** below **25 to 30 °C** (check the leaflet). **Never freeze insulin** — throw it away if frozen, or if clear insulin turns cloudy or clumped.
+- **Adrenaline pens (EpiPen / Jext)**: Store at **room temperature (15 to 25 °C)**. **Never refrigerate or freeze**; check the liquid looks clear through the viewing window.
+- **Liquid antibiotics, injected specialist medicines (biologics), eye drops, vaccines**: Hold times vary from hours to days — check the leaflet or call **111** or a pharmacist before use if warmed above **8 °C** for more than **4 hours**.
 
 ## 3. Keeping medicines cool without power
 - Move vital fridge medicines into an **insulated cool bag** with ice packs wrapped in a towel. **Never let vials or pens touch ice directly** — freezing ruins insulin and injected specialist medicines.

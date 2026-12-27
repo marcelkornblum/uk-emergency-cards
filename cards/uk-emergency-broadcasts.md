@@ -3,12 +3,12 @@ title: "Emergency Radio & Alerts"
 category: "Comms & Alerts"
 urgency: "standard"
 priority: 100
-source_name: "GOV.UK Emergency Alerts & BBC"
+source_name: "GOV.UK Emergency Alerts, BBC & IOPC"
 source_url: "https://www.gov.uk/alerts"
 last_verified: "2026-12-27"
 emergency_numbers:
   - "999 — Emergency Services only (do not call for general updates)"
-summary: "UK radio frequencies for battery or wind-up radios when internet and mobile networks fail, plus phone Emergency Alerts."
+summary: "UK radio frequencies for battery or wind-up radios when internet and mobile fail, plus Emergency Alerts and Silent Solution."
 keywords:
   - radio
   - bbc
@@ -23,29 +23,31 @@ keywords:
 ---
 
 ## 1. Official UK radio stations when internet and mobile fail
-Keep a **battery-powered or wind-up AM/FM radio** with spare batteries. During national or local emergencies, the BBC broadcasts official public safety updates.
+Keep a **battery or wind-up FM/AM radio** with spare batteries. During national or local emergencies, the BBC broadcasts official UK updates.
 
 | Station | Band and frequency | What it covers |
 | :--- | :--- | :--- |
-| **BBC Radio 4** | **92 to 95 MHz FM** | Main national news and government emergency broadcasts |
-| **BBC Radio 2** | **88 to 91 MHz FM** | National emergency backup broadcast |
-| **BBC Radio 5 Live** | **909 kHz / 693 kHz MW (AM)** | Nationwide long-range AM news and live incident updates |
-| **BBC Local Radio** | **94.9 to 104.9 MHz FM** (scan band) | County and city flood, power, water, and evacuation notices |
+| **BBC Radio 4** | **92.5 to 96.1 MHz** & **103.5 to 104.9 MHz FM** | Main national news and government emergency broadcasts |
+| **BBC Radio 2** | **88.1 to 90.2 MHz FM** | National emergency broadcast fallback |
+| **BBC Local & Nations** | **88.8 to 104.9 MHz FM** (scan band) | Local flood, power, water, and evacuation notices |
+| **BBC Radio 5 Live** | **909 kHz / 693 kHz MW (AM)** | AM news (note: regional MW transmitters are being switched off) |
 
-> [!NOTE] Long Wave (198 kHz) phase-out
-> BBC Radio 4 Long Wave (`198 kHz`) is being phased out as transmitters reach the end of their life. Tune to **FM (92 to 95 MHz)** and **MW/AM (909 / 693 kHz)** first.
+> [!NOTE] Long Wave (198 kHz) closed
+> BBC Radio 4 Long Wave (`198 kHz`) **permanently closed on 27 June 2026**. Use **FM** first, and write down your exact local BBC station frequency before an outage.
 
 ## 2. UK Government Emergency Alerts
-- Sent straight from mobile masts to compatible 4G and 5G phones in the affected area — they work even when voice and data networks are jammed.
-- Your phone plays a **loud siren for about 10 seconds**, even if it is on silent.
-- **What to do**: Stop safely (never read alerts while driving), read the full message carefully, and follow the instructions.
-- Keep Emergency Alerts turned on in phone settings (`Settings -> Notifications / Safety & Emergency -> Emergency Alerts`).
+- Sent straight from mobile masts to 4G and 5G phones in the affected area — works even when voice and data networks are jammed.
+- Plays a **loud siren for about 10 seconds** even if your phone is on silent.
+- **What to do**: Pull over safely before reading (never read while driving), read the full message, and follow the instructions.
+- Keep Emergency Alerts turned on:
+  - **iPhone**: `Settings -> Notifications -> Extreme Alerts / Severe Alerts`
+  - **Android**: Open `Settings` and search `"Emergency Alerts"`
 
-## 3. Calling 999 with weak mobile signal
-- **Any-network roaming**: UK mobile phones automatically connect to **any available network** (EE, O2, Three, Vodafone) for **999** calls, even when your own network shows *"No Service"* or *"Emergency Calls Only"*.
-- **Emergency SMS**: Pre-register by texting `register` to **999** if you are deaf, hard of hearing, or have a speech impairment.
-- **Silent Solution**: If you are in danger and cannot speak, dial **999** and press **55** when prompted so the operator connects you to police.
+## 3. Calling 999 when signal is weak
+- **Works on any network**: UK mobiles connect to **any available network** (EE, O2, Three, Vodafone) for **999** or **112** voice calls, even if your phone shows *"No Service"* or *"Emergency Calls Only"*.
+- **Emergency SMS** (for deaf, hard-of-hearing, or speech-impaired users): Pre-register in advance by texting `register` to **999**, then **reply `yes`** to the confirmation text. Note: Emergency SMS only works on your **home mobile network** (it cannot roam onto other networks).
+- **Silent Solution**: If you are in danger and cannot speak on a mobile, dial **999** and press **55** when prompted so the operator transfers you to police. Pressing `55` does **not** automatically share your GPS location — stay on the line if safe.
 
-## 4. Save battery and keep messages short
-- Listen to news bulletins on the hour and switch the radio off in between to save batteries.
-- Use **text messages (SMS)** instead of voice calls for family check-ins. Agree on one relative outside your area as a central family contact.
+## 4. Save battery and reach family
+- Listen to news on the hour, then switch the radio off between bulletins to save batteries.
+- Send **text messages (SMS)** instead of making voice calls. Agree on one out-of-area relative as a central family check-in point.

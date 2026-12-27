@@ -47,10 +47,10 @@ Only treat injured people once you are in a safer place. Heavy, spurting bleedin
 
 ![[applying-tourniquet.svg|Tourniquet applied high and tight above a bleeding lower-leg wound, clear of the knee joint]]
 
-1. **Press hard straight onto the wound** with a dressing, clean cloth, or clothing. **Do not lift it to check.**
+1. **Press hard straight onto the wound** with a dressing, clean cloth, or clothing (if an object is stuck in the wound, **do not pull it out** — press around both sides). **Do not lift it to check.**
 2. **If the wound is deep in the groin, armpit, or base of the neck**: Push clean cloth or gauze firmly into the wound and keep pressing hard without stopping.
 3. **If arm or leg bleeding does not stop with direct pressure (or a limb is severed)**: Use a tourniquet:
-   - Place it **high and tight** above the wound (never over a joint).
+   - Place it **5 to 7 cm (2 to 3 inches) above the wound** (or **high and tight** if you cannot see the exact wound under clothing — never over a joint).
    - Tighten until bright-red bleeding **stops completely** (this will hurt — do not loosen it).
    - Write the exact **time applied** on the tourniquet or the person's forehead.
    - **Never remove** a tourniquet once on — leave that to hospital teams.
@@ -58,7 +58,7 @@ Only treat injured people once you are in a safer place. Heavy, spurting bleedin
 4. **Keep the person warm**: Lay them flat, put insulation between them and cold ground, and cover them with coats or a foil blanket to reduce shock.
 
 ## 5. If several people are hurt — who to help first (triage)
-- **Not breathing** after opening the airway: Move on straight away if others need life-saving help.
+- **Not breathing** after opening the airway (tilt head back, lift chin, check for 10 seconds): Move on straight away if others need life-saving help.
 - **Life-threatening bleeding**: Stop the bleeding first (pressure, wound packing, or tourniquet).
 - **Unconscious but breathing**: Put them in the recovery position to protect their airway.
 - **Walking and talking**: Direct them to a safe area and ask them to help press on others' wounds.

@@ -40,6 +40,12 @@ Poor hand hygiene is the main cause of stomach-bug (gastroenteritis) outbreaks w
 
 - Wash hands with **soap and safe water for 20 seconds** after using the toilet, changing nappies, handling waste, and before preparing or eating food.
 - If water is scarce, use **alcohol hand gel (at least 60% alcohol)**. Alcohol gel does **not** kill norovirus and does not work well on visibly muddy or dirty hands — wash off visible dirt first with a small pour of soapy water.
+- **If anyone has diarrhoea or vomiting**: Keep them isolated from food preparation until **48 hours after symptoms stop**.
 
 ## 4. Disinfecting surfaces
-To disinfect soiled surfaces or toilet rims, mix **1 part standard 5% household bleach to 50 parts water** (about **20 ml or 4 teaspoons per litre**). Leave the surface wet for **5 minutes** before wiping. **Never mix bleach with ammonia, vinegar, or toilet descalers** — it makes toxic chlorine gas.
+1. **Wash off visible dirt first** with soap and water (dirt stops bleach working).
+2. Mix **1 part standard 5% household bleach to 50 parts water** (about **20 ml or 4 teaspoons per litre**). Mix a **fresh batch every 24 hours** (diluted bleach loses strength).
+3. Wear gloves, keep the room ventilated, and leave surfaces wet for **5 minutes** before wiping.
+
+> [!CAUTION] Never mix bleach with other cleaners
+> **Never mix bleach with ammonia, vinegar, or toilet descalers** — it makes toxic chlorine gas.

@@ -3,8 +3,8 @@ title: "Safe Drinking Water"
 category: "Water & Sanitation"
 urgency: "high"
 priority: 40
-source_name: "GOV.UK Prepare, UKHSA & WHO"
-source_url: "https://prepare.campaign.gov.uk/get-prepared-for-emergencies/"
+source_name: "GOV.UK Be Ready, UKHSA & WHO"
+source_url: "https://beready.campaign.gov.uk/"
 last_verified: "2026-12-27"
 emergency_numbers:
   - "111 — NHS 111 (persistent vomiting, diarrhoea, or dehydration)"
@@ -42,11 +42,11 @@ If tap pressure drops, **fill clean containers, pots, and the bath straight away
 - **Never drink**: Radiator water, hot-water cylinder water (may contain chemicals or sediment), floodwater, or water smelling of fuel or chemicals.
 
 ## 3. Method A — boiling (safest method)
-Boiling kills **bacteria, viruses, and parasites** (including *Cryptosporidium*).
+Boiling kills **bacteria, viruses, and parasites** (including *Cryptosporidium*). **Note**: Boiling, bleach, and standard filters do **not** remove fuel, chemicals, or heavy metals.
 
 1. If the water is cloudy, let dirt settle and **filter it through a clean coffee filter, cloth, or paper towel** first.
-2. Bring the water to a **rolling boil for at least 1 minute** (3 minutes if above 2,000 metres).
-3. Let it cool naturally in a clean, covered container. Pour it back and forth between two clean containers to improve the flat taste.
+2. Bring the water to a **rolling boil for at least 1 minute** (3 minutes if above 2,000 metres; an electric kettle clicking off is enough for a UK Boil Water Notice).
+3. Let it cool naturally in a clean, covered container. Use boiled/safe water for **brushing teeth, making ice, and mixing baby formula** too. Pour it back and forth between two clean containers to improve the flat taste.
 
 ## 4. Method B — unscented household bleach
 Use **only** plain, unscented household bleach containing **sodium hypochlorite**. Check the label — **never** use thick, gel, scented, colour-safe, or added-detergent bleach.
@@ -58,7 +58,7 @@ Use **only** plain, unscented household bleach containing **sodium hypochlorite*
 | :--- | :--- | :--- | :--- |
 | **About 5% sodium hypochlorite** (standard thin UK bleach) | **2 drops** (about 0.1 ml) | **10 drops** (about 0.5 ml) | **40 drops** (about 2 ml) |
 | **About 2.5% sodium hypochlorite** (dilute value bleach) | **4 drops** (about 0.2 ml) | **20 drops** (about 1.0 ml) | **80 drops** (about 4 ml) |
-| **About 8.25% sodium hypochlorite** (concentrated) | **1 drop** (about 0.05 ml) | **5 drops** (about 0.25 ml) | **20 drops** (about 1.0 ml) |
+| **About 8.25% sodium hypochlorite** (concentrated) | **2 drops** (about 0.1 ml) | **6 drops** (about 0.3 ml) | **20 drops** (about 1.0 ml) |
 
 1. Filter cloudy water first through a clean cloth, coffee filter, or paper towel.
 2. Add the drops from the table above (double the dose if the water is still slightly cloudy), stir well, and **wait at least 30 minutes** before drinking.
@@ -69,5 +69,5 @@ Use **only** plain, unscented household bleach containing **sodium hypochlorite*
 ## 5. Homemade oral rehydration drink (WHO recipe)
 Use for severe diarrhoea or vomiting when shop sachets (like Dioralyte) are not available:
 
-- Mix **1 litre of safe water + 6 level teaspoons of sugar + ½ level teaspoon of salt** until dissolved (it should taste **no saltier than tears** — never add extra salt).
-- Give small, frequent sips, especially to children and older adults. Call **111** (or **999** if drowsy, confused, or unable to keep fluids down).
+- Mix **1 litre of safe water + 6 level teaspoons of sugar + ½ level teaspoon of salt** (using standard measuring spoons) until dissolved (it should taste **no saltier than tears** — never add extra salt).
+- Give small, frequent sips, especially to children and older adults. **Throw away any unused drink after 24 hours.** Call **111** (or **999** if drowsy, confused, or unable to keep fluids down).

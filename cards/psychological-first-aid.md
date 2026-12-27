@@ -9,6 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - "111 — NHS Urgent Mental Health Helpline (select option 2, 24/7)"
   - "116 123 — Samaritans (free 24/7 listening support)"
+  - "85258 — Text SHOUT for free 24/7 confidential crisis text support"
   - "999 — Immediate risk of self-harm or harm to others"
 summary: "Practical steps to calm and support distressed adults and children during and after an emergency."
 keywords:
@@ -25,7 +26,11 @@ keywords:
 ---
 
 > [!IMPORTANT] Urgent mental health help
-> Call **999** if someone is at immediate risk of harming themselves or others. For 24/7 NHS urgent mental health support, call **111** (option 2). For free confidential listening at any time, call Samaritans on **116 123**.
+> Call **999** if someone is at immediate risk of harming themselves or others. For 24/7 NHS urgent mental health support, call **111** (option 2). For free confidential listening, call Samaritans on **116 123**, or text **SHOUT** to **85258** if you cannot speak aloud.
+
+> [!TIP] If you are panicking right now
+> - **Box breathing**: Breathe in for 4 seconds, hold for 4, breathe out for 4, hold for 4. Repeat 4 times.
+> - **5-4-3-2-1 grounding**: Name 5 things you can see, 4 you can feel, 3 you can hear, 2 you can smell, and 1 you can taste.
 
 ## 1. Three steps to help someone in distress (LOOK — LISTEN — LINK)
 You do not need medical training to give practical, calm support during a crisis.

@@ -3,8 +3,8 @@ title: "Quick Evacuation & Grab Bag"
 category: "Utilities & Home"
 urgency: "high"
 priority: 45
-source_name: "GOV.UK Prepare"
-source_url: "https://prepare.campaign.gov.uk/get-prepared-for-emergencies/"
+source_name: "GOV.UK Be Ready"
+source_url: "https://beready.campaign.gov.uk/"
 last_verified: "2026-12-27"
 emergency_numbers:
   - "999 — Immediate danger to life (fire, gas explosion risk, rising floodwater)"
@@ -34,7 +34,8 @@ keywords:
 
 ## 2. Next 2 minutes — clothes, water and baby or pet items
 - **Warm waterproof layers and sturdy shoes** for everyone (rest centres are often cold sports halls).
-- **Drinking water and snacks**: Bottled water and no-cook, high-energy food (cereal bars, nuts, biscuits).
+- **Drinking water and snacks**: Bottled water, no-cook high-energy food (cereal bars, nuts, biscuits), and a manual tin opener if packing tins.
+- **Basic first aid and hygiene**: Small first aid kit, wet wipes, hand sanitiser, and a waterproof bag or pouch for phones and documents.
 - **Baby and pet basics**: Nappies, formula, bottles, pet food, and bowls.
 - **Torch and wind-up radio** if close to hand.
 

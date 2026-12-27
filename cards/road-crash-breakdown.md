@@ -32,15 +32,15 @@ keywords:
 2. **Switch on hazard lights** (and sidelights in the dark or fog).
 3. **Get out on the left-hand side** (away from traffic) — **do not stay inside the vehicle**. Leave pets safely inside the car unless it is on fire.
 4. **Get behind the safety barrier** and move further up the bank if you can. Never use a warning triangle on a motorway.
-5. **Call for help**: Call **999** if in danger or blocking a lane, or **0300 123 5000** for National Highways. If you have no mobile signal, walk to the nearest orange roadside emergency phone (arrows on marker posts point to the closest one).
+5. **Call for help**: Once safely behind the barrier, call your **breakdown provider**, or call **999** if in danger or blocking a lane (**0300 123 5000** for National Highways). If an **orange roadside emergency phone** is safely reachable without crossing live lanes or walking on a smart motorway with no hard shoulder, use it — it pinpoints your exact location automatically.
 
 ## 2. Road crash scene safety
-1. **Park safely** well clear of the crash with **hazard lights on** before getting out. On ordinary roads (never motorways), place a warning triangle at least 45 metres behind the crash if safe.
-2. **Make vehicles safe**: Switch off car ignitions, apply handbrakes, and keep everyone away from **leaking fuel** or **undeployed airbags**. For electric or hybrid cars, **never touch damaged orange high-voltage cables**.
+1. **Park safely** well clear of the crash with **hazard lights on** (wear a hi-vis vest if safely to hand) before getting out. On ordinary roads (never motorways), place a warning triangle at least 45 metres behind the crash if safe.
+2. **Make vehicles safe**: Switch off car ignitions, apply handbrakes, **do not smoke**, and keep everyone away from **leaking fuel** or **undeployed airbags**. For electric or hybrid cars, **never touch damaged orange high-voltage cables**.
 3. **Do not move casualties** unless there is fire, rising water, or immediate danger of another impact — moving someone can worsen a spinal injury.
 4. Call **999** and give the road number, direction of travel, nearest junction or marker-post number, number of casualties, and whether anyone is trapped.
 
 ## 3. Helping casualties while waiting for 999
 - Keep conscious casualties calm and warm in the vehicle — tell them to keep their head and neck still.
-- Do **not** remove a motorcyclist's helmet unless they are unconscious and not breathing normally.
+- Do **not** remove a motorcyclist's helmet unless they are unconscious and not breathing normally (if essential for CPR, ideally use two people to keep the head and neck aligned).
 - For life-threatening bleeding, CPR, or spinal injury rules, see [[first-aid-lifesaving|First Aid & CPR]] and [[injuries-head-spine-fractures|Injuries, Fractures & Wounds]].

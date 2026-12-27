@@ -3,8 +3,8 @@ title: "Power Cuts"
 category: "Utilities & Home"
 urgency: "high"
 priority: 20
-source_name: "GOV.UK Prepare & UK Power Networks"
-source_url: "https://prepare.campaign.gov.uk/get-prepared-for-emergencies/power-cuts/"
+source_name: "GOV.UK Be Ready & UK Power Networks"
+source_url: "https://beready.campaign.gov.uk/"
 last_verified: "2026-12-27"
 emergency_numbers:
   - "105 — Free national power cut helpline (24/7)"
@@ -23,15 +23,15 @@ keywords:
 ---
 
 ## 1. First 10 minutes
-1. **Check if it is only your home**: Look at your fuse box (consumer unit) for tripped switches and check if street lights or neighbours have power.
+1. **Check if it is only your home**: Look at your fuse box (consumer unit) for tripped switches, check prepayment meter credit if you have one, and see if street lights or neighbours have power.
 2. **Report the power cut**: Call **105** (free from mobiles and landlines) to reach your local electricity network.
-3. **Unplug sensitive appliances** (TVs, computers, microwaves) to protect them from power surges when electricity returns.
+3. **Switch off heat-producing appliances** (ovens, hobs, irons, electric heaters) so they cannot start a fire when power returns unattended, and unplug sensitive electronics (TVs, computers).
 4. **Leave one light switch ON** so you know straight away when power is back.
 5. **Keep fridge and freezer doors shut** — see [[food-fridge-freezer|Fridge, Freezer & Food Safety]].
 
 ## 2. Fallen power lines
 > [!CAUTION] Stay clear of fallen cables
-> Treat every fallen or low-hanging cable as **live**. Keep yourself, children, and pets at least **10 metres away**, warn others, and call **999** or **105**.
+> Treat every fallen or low-hanging cable as **live**. Keep yourself, children, and pets at least **10 metres away**, warn others, and call **999** or **105**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if the car catches fire).
 
 ## 3. Safe lighting and heating
 - Use **LED torches, head-torches, or battery lanterns**. Avoid candles if you can — they are a major cause of house fires during power cuts.
@@ -39,7 +39,7 @@ keywords:
 
 ## 4. Save phone and radio batteries
 - Switch phones to **Low Power / Battery Saver** mode and turn screen brightness down.
-- Send **text messages (SMS)** instead of making voice calls when mobile masts are busy or on backup power. Texts use far less signal and queue until sent.
+- **Landlines**: Cordless phones and Digital Voice landlines plugged into your broadband router will **not** work in a power cut — keep a charged mobile phone handy for **999** or **105**.
 - Charge phones from power banks or a car USB port. Only run a car engine **outdoors**, never in a garage.
 - Tune a battery or wind-up radio to BBC stations for updates — see [[uk-emergency-broadcasts|Emergency Radio & Alerts]].
 

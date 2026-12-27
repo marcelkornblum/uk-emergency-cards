@@ -42,14 +42,14 @@ keywords:
 > - Vomiting more than once, a worsening severe headache, or fits (seizures)
 > - Confusion, slurred speech, memory loss, or unusual behaviour
 > - Weakness, numbness, or loss of balance in any arm or leg
-> - **Clear fluid or blood leaking from the ears or nose**, or pupils of different sizes
-> - Any head injury in someone taking **blood thinners** (warfarin, apixaban, rivaroxaban, clopidogrel) or after a high-speed fall or crash
+> - **Clear fluid or blood leaking from the ears or nose**, bruising behind the ears, a dent in the skull, or pupils of different sizes
+> - Any head injury after falling **more than 1 metre (or 5 stairs)**, a high-speed crash, in a **baby under 1 year**, or in someone taking **blood thinners** (warfarin, apixaban, rivaroxaban, clopidogrel)
 
-For minor bumps **with none of these warning signs**: hold a wrapped cold pack on the bump, rest, and **stay with a responsible adult for 24 hours**. Avoid alcohol and sleeping pills.
+For minor bumps **with none of these warning signs**: hold a wrapped cold pack on the bump, rest, and **stay with a responsible adult for 24 hours** (call **111** if they vomit even once; do not drive yourself to A&E; avoid alcohol and sleeping pills).
 
 ## 2. Electric shock
-1. **Do not touch the person** while they may still be touching the power source.
-2. **Switch off the power straight away** at the wall socket or the **main switch on the fuse box (consumer unit)**. If you cannot turn the power off, stand on dry insulating material (a rubber mat or thick dry book) and push the cable or person clear with a **dry wooden broom handle or plastic object**.
+1. **High-voltage power lines (overhead or fallen cables)**: **Stay well back (at least 10 metres)** and call **999** — electricity can jump through air; **never** approach with a broom or stick.
+2. **Household mains shock**: **Do not touch the person** while they may still be touching the power source. Switch off the power straight away at the wall socket or the **main switch on the fuse box (consumer unit)**. Only if you cannot turn off household mains power, stand on dry insulating material (a rubber mat or thick dry book) and push the cable or person clear with a **dry wooden broom handle or plastic object**.
 3. Call **999** for any high-voltage shock, loss of consciousness, burns, or chest pain — even if they seem fine afterwards (hidden heart-rhythm risk).
 4. Once safe, check breathing and start **CPR** if needed. Cool any burns under cool running water for **20 minutes** — see [[first-aid-lifesaving|First Aid & CPR]].
 
@@ -78,5 +78,5 @@ Signs: Severe pain, swelling, bruising, bent or unnatural shape, unable to move 
 ## 6. Bites, stings, eye injuries and wounds
 - **Animal or human bites**: Wash well with warm soapy water, stop bleeding, remove rings or watches before swelling starts, and call **111** or visit an Urgent Treatment Centre (infection and tetanus risk).
 - **Insect stings and adder bites**: For bee stings, **scrape the stinger out sideways** with a bank card (do not squeeze the venom sac with tweezers) and watch for severe allergic reaction. For a suspected **UK adder bite**, keep the limb still, remove rings, and call **999** or go to A&E (never cut, suck, or use a tourniquet).
-- **Eye injuries**: For **chemical splashes**, flush with clean running water for **at least 20 minutes** (tilt the head so water runs away from the good eye) and go to A&E. For an **object stuck in the eye**, **do not remove it** — cover both eyes lightly to stop eye movement and call **999** or go to A&E.
+- **Eye injuries**: For **chemical splashes**, flush with clean running water for **at least 20 minutes** (tilt the head so water runs away from the good eye) and go to A&E. For an **object stuck in the eye**, **do not remove it** — cover **the injured eye** lightly (keep eyes still) and call **999** or go to A&E.
 - **Severe bleeding and shock**: Press firmly on the wound, never pull out stuck objects, and treat for shock — see [[first-aid-lifesaving#5-severe-bleeding-and-shock|Severe bleeding and shock]].

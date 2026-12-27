@@ -26,7 +26,7 @@ keywords:
 ## 1. Storms and high winds
 - **Stay indoors** during peak gusts and keep away from windows and conservatories.
 - **Before the storm arrives**: Secure loose garden furniture, trampolines, bins, and ladders. Park cars away from large trees, walls, and fences. Close and latch internal doors and loft hatches.
-- **Avoid travel** unless essential. If you must drive, watch for fallen branches, exposed bridges, motorways, and high-sided vehicles. **Never** drive near fallen power lines — stay at least **10 metres clear** and call **105** or **999**.
+- **Avoid travel** unless essential. If you must drive, watch for fallen branches, exposed bridges, motorways, and high-sided vehicles. **Never** drive near fallen power lines — stay at least **10 metres clear** and call **105** or **999**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if it catches fire).
 - **After the storm**: **Do not** climb onto wet roofs or touch damaged chimneys, loose tiles, or hanging branches. Wait for daylight and qualified tradespeople.
 
 ---
@@ -34,11 +34,11 @@ keywords:
 ## 2. If a pipe bursts indoors
 Follow these steps in order to limit water damage and prevent electric shock:
 
-1. **Turn off the internal water stopcock** straight away. Turn it **clockwise** until tight (usually under the kitchen sink, in a utility room, or in the hallway). If it is stuck, turn off the **external stop valve** at the edge of your property.
+1. **Turn off the internal water stopcock** straight away. Turn it **clockwise** until tight (usually under the kitchen sink, in a utility room, or in the hallway). **Do not force a seized valve with a wrench** (it can snap) — turn off the **external stop valve** at the edge of your property or call a plumber.
 2. **Switch off the electrics** if water is near ceilings, lights, or sockets. Turn off the affected circuit (or the main switch) at the fuse box (consumer unit) **only if your hands and feet are dry**. Never touch wet switches or fittings.
 3. **Turn off your central heating, boiler, and immersion heater** so hot-water tanks do not run dry or overheat.
 4. **Drain the pipes**: Open all **cold taps** (ground floor first) and flush toilets once or twice to release pressure. Once the boiler is off, open the hot taps too.
-5. **Ease a bulging ceiling**: Put a large bucket underneath and carefully **pierce a small hole** in the lowest bulge with a broom handle or screwdriver. This lets water drain slowly so the whole ceiling does not collapse.
+5. **Ease a bulging ceiling**: Only if clear of ceiling lights and wiring (and with electrics switched off), put a large bucket underneath and carefully **pierce a small hole** in the lowest bulge with a broom handle or screwdriver so water drains slowly. If near wiring or unsure, stay out of the room.
 6. **Catch water and dry out**: Move valuables away, soak up standing water, take photos for insurance, and call an approved plumber (WaterSafe).
 
 > [!TIP] Freezing weather and cold snaps
