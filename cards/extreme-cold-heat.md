@@ -36,7 +36,7 @@ Target indoor temperature for vulnerable people is **at least 18 °C**. If heati
 4. **Do NOT** put them in a hot bath, apply direct hot water bottles to skin, rub limbs, or give alcohol (causes cold blood from limbs to rush to the heart).
 
 ### Prevent Burst Pipes
-- Know where your **internal water stopcock** is located.
+- Know where your **internal water stopcock** is located. If a pipe bursts, see [[storms-burst-pipes|Storms, High Winds & Burst Pipes]].
 - If the house will stay below freezing with no heating, turn off the stopcock and drain taps to avoid burst pipes when the thaw arrives.
 
 ---

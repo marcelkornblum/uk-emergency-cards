@@ -18,7 +18,6 @@ keywords:
   - run hide tell
   - tourniquet
   - bleeding
-  - citrate
   - citizenAID
   - wound packing
 ---

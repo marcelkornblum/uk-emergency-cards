@@ -44,5 +44,5 @@ keywords:
 - Keep a battery/wind-up radio tuned to BBC stations — see [[uk-emergency-broadcasts|UK Emergency Broadcast Frequencies & Alerts]].
 
 ## 5. Medical Equipment & Vulnerable People
-- If anyone in the household relies on mains-powered medical equipment (oxygen concentrators, CPAP, stairlifts, refrigerated insulin), contact your DNO on **105** and request Priority Services Register support, or call **NHS 111** / **999** if backup batteries run low.
+- If anyone in the household relies on mains-powered medical equipment (oxygen concentrators, CPAP, stairlifts) or refrigerated medicines, contact your DNO on **105** for Priority Services Register support, or call **111** / **999** if backup batteries run low. See [[emergency-prescriptions-medicines|Emergency Prescriptions & Refrigerated Medicines]].
 - Check on elderly or vulnerable neighbours once your own household is safe.
