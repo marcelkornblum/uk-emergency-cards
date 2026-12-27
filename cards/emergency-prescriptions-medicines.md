@@ -20,6 +20,10 @@ keywords:
   - power cut
   - nhs 111
   - refrigerated
+map_categories:
+  - pharmacy
+  - gp
+  - hospital
 ---
 
 ## 1. Getting an urgent NHS prescription

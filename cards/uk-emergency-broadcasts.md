@@ -20,6 +20,11 @@ keywords:
   - broadcast
   - emergency alerts
   - comms
+map_categories:
+  - community_hub
+  - police
+  - post_office
+  - hardware_diy
 ---
 
 ## 1. Official UK radio stations when internet and mobile fail

@@ -20,6 +20,11 @@ keywords:
   - bleeding
   - citizenAID
   - wound packing
+map_categories:
+  - hospital
+  - aed
+  - police
+  - shelter
 ---
 
 > [!CAUTION] Immediate priority: RUN — HIDE — TELL

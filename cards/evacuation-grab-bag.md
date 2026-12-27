@@ -20,6 +20,14 @@ keywords:
   - pets
   - shutoffs
   - meeting point
+map_categories:
+  - community_hub
+  - place_of_worship
+  - train_station
+  - fuel
+  - atm
+  - post_office
+  - vet
 ---
 
 > [!CAUTION] If there is immediate danger (fire or a gas smell)

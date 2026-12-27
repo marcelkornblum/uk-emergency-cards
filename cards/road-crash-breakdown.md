@@ -22,6 +22,12 @@ keywords:
   - barrier
   - airbag
   - ev
+map_categories:
+  - hospital
+  - aed
+  - police
+  - fire_station
+  - fuel
 ---
 
 > [!CAUTION] Live motorway lane — stay inside and call 999

@@ -18,6 +18,11 @@ keywords:
   - boiler
   - generator
   - 0800 111 999
+map_categories:
+  - hospital
+  - fire_station
+  - community_hub
+  - vet
 ---
 
 ## 1. If you smell gas

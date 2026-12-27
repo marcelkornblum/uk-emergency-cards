@@ -21,6 +21,12 @@ keywords:
   - sewage
   - evacuation
   - 0345 988 1188
+map_categories:
+  - community_hub
+  - place_of_worship
+  - fire_station
+  - hardware_diy
+  - supermarket
 ---
 
 ## 1. Before water enters your home

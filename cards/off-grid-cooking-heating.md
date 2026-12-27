@@ -24,6 +24,11 @@ keywords:
   - candles
   - carbon monoxide
   - fire safety
+map_categories:
+  - hardware_diy
+  - fuel
+  - supermarket
+  - community_hub
 ---
 
 > [!CAUTION] Never use outdoor fuel appliances indoors

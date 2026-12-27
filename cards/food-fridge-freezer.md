@@ -19,6 +19,9 @@ keywords:
   - meat
   - dairy
   - spoilage
+map_categories:
+  - supermarket
+  - drinking_water
 ---
 
 > [!IMPORTANT] Golden rule: keep the doors shut

@@ -24,6 +24,12 @@ keywords:
   - heat exhaustion
   - dehydration
   - pipes
+map_categories:
+  - community_hub
+  - place_of_worship
+  - hospital
+  - drinking_water
+  - hardware_diy
 ---
 
 ## 1. Extreme cold and hypothermia

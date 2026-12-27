@@ -21,6 +21,11 @@ keywords:
   - leak
   - water leak
   - ceiling
+map_categories:
+  - hardware_diy
+  - drinking_water
+  - fire_station
+  - community_hub
 ---
 
 ## 1. Storms and high winds

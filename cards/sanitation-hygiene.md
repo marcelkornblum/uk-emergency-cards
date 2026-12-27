@@ -19,6 +19,12 @@ keywords:
   - bleach
   - waste
   - diarrhoea
+map_categories:
+  - toilets
+  - drinking_water
+  - water_source
+  - supermarket
+  - hardware_diy
 ---
 
 ## 1. If mains water is off and sewers still work

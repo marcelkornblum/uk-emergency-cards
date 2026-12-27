@@ -28,6 +28,10 @@ keywords:
   - heart attack
   - sepsis
   - drabc
+map_categories:
+  - hospital
+  - aed
+  - pharmacy
 ---
 
 ## 1. Check the person first (DRABC)

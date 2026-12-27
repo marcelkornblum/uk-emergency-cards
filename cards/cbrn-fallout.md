@@ -21,6 +21,11 @@ keywords:
   - decontamination
   - iodine
   - go in stay in tune in
+map_categories:
+  - shelter
+  - hospital
+  - pharmacy
+  - community_hub
 ---
 
 > [!CAUTION] Golden rule: GO IN — STAY IN — TUNE IN

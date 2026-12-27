@@ -27,6 +27,11 @@ keywords:
   - rehydration
   - diarrhoea
   - vomiting
+map_categories:
+  - drinking_water
+  - water_source
+  - supermarket
+  - pharmacy
 ---
 
 ## 1. How much water you need each day

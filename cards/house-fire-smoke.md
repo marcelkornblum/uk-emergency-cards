@@ -21,6 +21,12 @@ keywords:
   - electrical fire
   - trapped
   - 999
+map_categories:
+  - fire_station
+  - hospital
+  - community_hub
+  - place_of_worship
+  - vet
 ---
 
 > [!CAUTION] Golden rule: GET OUT — STAY OUT — CALL 999

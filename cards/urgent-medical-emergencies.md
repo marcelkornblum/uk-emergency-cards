@@ -24,6 +24,11 @@ keywords:
   - meningitis
   - glass test
   - drowning
+map_categories:
+  - hospital
+  - aed
+  - pharmacy
+  - gp
 ---
 
 ## 1. Seizure (fit)

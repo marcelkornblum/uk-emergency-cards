@@ -24,6 +24,11 @@ keywords:
   - psychological first aid
   - samaritans
   - 116 123
+map_categories:
+  - community_hub
+  - place_of_worship
+  - gp
+  - hospital
 ---
 
 > [!IMPORTANT] Urgent mental health help

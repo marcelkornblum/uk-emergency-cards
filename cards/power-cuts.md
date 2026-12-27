@@ -20,6 +20,14 @@ keywords:
   - fuse box
   - consumer unit
   - priority services register
+map_categories:
+  - community_hub
+  - place_of_worship
+  - fuel
+  - hardware_diy
+  - atm
+  - post_office
+  - supermarket
 ---
 
 ## 1. First 10 minutes

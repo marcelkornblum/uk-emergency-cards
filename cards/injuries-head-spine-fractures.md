@@ -33,6 +33,11 @@ keywords:
   - eye injury
   - wound
   - bleeding
+map_categories:
+  - hospital
+  - aed
+  - pharmacy
+  - gp
 ---
 
 ## 1. Head injury and concussion
