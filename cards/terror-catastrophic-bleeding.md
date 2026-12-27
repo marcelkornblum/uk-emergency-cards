@@ -52,6 +52,7 @@ Only treat casualties once you are in a place of relative safety. Severe arteria
    - Tighten until bright-red bleeding **completely stops** (this will be painful — do not loosen it).
    - Note the exact **time applied** on the tourniquet or the casualty's forehead.
    - **Never remove** a tourniquet once applied; leave removal to hospital teams.
+   - **If you have no commercial tourniquet**: Keep packing the wound and pressing hard continuously; only improvise a windlass tourniquet using a **wide (>= 4 cm) cloth/scarf and rigid stick** (never wire, string, or a belt).
 4. **Keep the casualty warm**: Lay them flat, insulate from cold ground, and cover with coats or a foil blanket to reduce shock.
 
 ## 5. Multiple Casualties (CitizenAID Quick Triage)

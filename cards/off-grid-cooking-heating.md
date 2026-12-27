@@ -13,6 +13,10 @@ summary: "Safe outdoor-only rules for camping stoves, BBQs, and generators, plus
 keywords:
   - cooking
   - heating
+  - no heating
+  - boiler
+  - central heating
+  - radiator
   - camping stove
   - bbq
   - charcoal
@@ -33,7 +37,7 @@ keywords:
 
 ## 2. Generator Safety
 - Position generators **outdoors at least 6 metres** from the building, with exhaust pointing away from all windows, doors, and trickle vents.
-- **Never back-feed** a house wall socket (risk of electrocuting utility engineers and causing house fires); plug appliances directly into the generator via heavy-duty outdoor RCD-protected extension leads, or use a professionally installed transfer switch.
+- **Never plug a generator into a house wall socket** (back-feeding can electrocute utility engineers and cause house fires); plug appliances directly into the generator via a heavy-duty outdoor safety-breaker (RCD) extension lead, or use a professionally installed transfer switch.
 - **Switch off and let cool for at least 15 minutes** before refuelling.
 
 ## 3. Staying Warm Safely Indoors Without Mains Heating

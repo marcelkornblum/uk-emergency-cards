@@ -15,6 +15,10 @@ keywords:
   - hypothermia
   - frostbite
   - snow
+  - boiler
+  - no heating
+  - central heating
+  - radiator
   - heatwave
   - heatstroke
   - heat exhaustion

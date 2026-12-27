@@ -12,6 +12,9 @@ emergency_numbers:
 summary: "Daily water needs, emergency home sources, boiling protocol, and exact unscented household bleach dosing."
 keywords:
   - water
+  - no water
+  - water cut
+  - tap dry
   - drinking water
   - boil
   - bleach
@@ -42,14 +45,14 @@ Boiling kills **bacteria, viruses, and parasites** (including *Cryptosporidium*)
 ## 4. Method B — Unscented Household Bleach Disinfection
 Use **only** plain, unscented household bleach containing **sodium hypochlorite** (check the label — **never** use thick, gel, scented, colour-safe, or added-detergent bleach).
 
-> [!WARNING] Filter Cloudy Water First
-> Disinfectant bleach is inactivated by mud and organic debris. Always filter cloudy water through clean cloth before dosing. Note: bleach is less effective against *Cryptosporidium* than boiling.
+> [!WARNING] Check the Percentage & Filter Cloudy Water First
+> Many UK supermarket thin bleaches only state `<5% chlorine-based bleaching agents` without an exact percentage — if the exact `%` is not printed on the bottle, **boil the water or use water purification tablets instead**. Always filter cloudy water through clean cloth before dosing (and note bleach is less effective against *Cryptosporidium* than boiling).
 
 | Bleach Concentration (Label) | Per 1 Litre (Clear Water) | Per 5 Litres (Clear Water) | Per 20 Litres (Clear Water) |
 | :--- | :--- | :--- | :--- |
 | **~5% sodium hypochlorite** (standard thin UK bleach) | **2 drops** (~0.1 ml) | **10 drops** (~0.5 ml) | **40 drops** (~2 ml) |
 | **~2.5% sodium hypochlorite** (dilute value bleach) | **4 drops** (~0.2 ml) | **20 drops** (~1.0 ml) | **80 drops** (~4 ml) |
-| **~8.25% sodium hypochlorite** (concentrated) | **1–2 drops** | **6 drops** | **25 drops** |
+| **~8.25% sodium hypochlorite** (concentrated) | **1 drop** (~0.05 ml) | **5 drops** (~0.25 ml) | **20 drops** (~1.0 ml) |
 
 1. Stir well and **wait at least 30 minutes** before drinking.
 2. After 30 minutes, the water should have a **faint chlorine smell**. If it does not, repeat the dose once and wait another 15 minutes.

@@ -39,7 +39,7 @@ keywords:
 - **Torch & wind-up radio** (if to hand).
 
 ## 3. Final Minute — Secure the House (Only If Safe)
-- **Turn off utilities** if instructed or if evacuating for flood/extended absence (water stopcock, gas valve, consumer unit — **never** touch electrical switches if you smell gas or are standing in water).
+- **Turn off utilities** if instructed or if evacuating for flood/extended absence (water stopcock, gas valve, consumer unit) — **never touch gas or electrical switches if you smell gas or are standing in water**.
 - **Close internal doors and lock external doors and windows.**
 - **Leave a quick note** on the inside of the front door or message your out-of-area family contact with where you are heading.
 
