@@ -23,6 +23,10 @@ keywords:
   - purification
   - filter
   - dehydration
+  - ors
+  - rehydration
+  - diarrhoea
+  - vomiting
 ---
 
 ## 1. How much water you need each day
@@ -58,3 +62,8 @@ Use **only** plain, unscented household bleach containing **sodium hypochlorite*
 2. After 30 minutes, the water should have a **faint chlorine smell**. If it does not, repeat the dose once and wait another **15 minutes**.
 3. If the water is still cloudy after filtering, **double the dose** and wait **30 minutes**.
 4. **Water purification tablets** (such as Oasis or Aquatabs): Follow the exact litre ratio printed on the packet.
+
+## 5. Homemade oral rehydration drink (WHO recipe)
+Use for severe diarrhoea or vomiting when shop sachets (like Dioralyte) are not available:
+- Mix **1 litre of safe water + 6 level teaspoons of sugar + ½ level teaspoon of salt** until dissolved (it should taste **no saltier than tears** — never add extra salt).
+- Give small, frequent sips, especially to children and older adults. Call **111** (or **999** if drowsy, confused, or unable to keep fluids down).
