@@ -1,5 +1,5 @@
 ---
-title: "Injuries: Head, Spine, Fractures & Everyday Wounds"
+title: "Injuries, Fractures & Wounds"
 category: "Medical & First Aid"
 urgency: "high"
 priority: 35
@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - "999 / 112 — Ambulance (electric shock, spinal injury, open fracture, or head red flags)"
   - "111 — NHS 111 (minor head bumps, bites, sprains, or wound advice)"
-summary: "Head injury red flags, spinal injury, fractures, electric shock, nosebleeds, bites/stings, and eye injuries."
+summary: "First aid for head and spinal injuries, broken bones, electric shock, nosebleeds, bites, stings, and eye injuries."
 keywords:
   - head injury
   - concussion
@@ -35,46 +35,46 @@ keywords:
   - bleeding
 ---
 
-## 1. Head Injury & Concussion
+## 1. Head injury and concussion
 
-> [!CAUTION] Head Injury Red Flags — Call 999 or Go to A&E Immediately
-> - Any loss of consciousness (even briefly) or difficulty staying awake / increasing drowsiness
-> - Vomiting more than once, worsening severe headache, or seizures
+> [!CAUTION] Head injury warning signs — call 999 or go to A&E straight away
+> - Any loss of consciousness (even briefly), difficulty staying awake, or growing drowsiness
+> - Vomiting more than once, a worsening severe headache, or fits (seizures)
 > - Confusion, slurred speech, memory loss, or unusual behaviour
-> - Weakness, numbness, or loss of balance in any limb
-> - **Clear fluid or blood leaking from the ears or nose**, or unequal pupils
-> - Any head injury in someone taking **blood thinners** (warfarin, apixaban, rivaroxaban, clopidogrel) or after a high-speed fall/crash
+> - Weakness, numbness, or loss of balance in any arm or leg
+> - **Clear fluid or blood leaking from the ears or nose**, or pupils of different sizes
+> - Any head injury in someone taking **blood thinners** (warfarin, apixaban, rivaroxaban, clopidogrel) or after a high-speed fall or crash
 
-For minor bumps **with none of the red flags above**: apply a wrapped cold compress, rest, and **stay with a responsible adult for the first 24 hours** (no alcohol or sleeping pills).
+For minor bumps **with none of these warning signs**: hold a wrapped cold pack on the bump, rest, and **stay with a responsible adult for 24 hours**. Avoid alcohol and sleeping pills.
 
-## 2. Electric Shock / Electrocution
-1. **Do NOT touch the casualty** while they may still be in contact with the electrical source.
-2. **Isolate the power immediately**: Switch off the appliance at the wall or trip the **main switch at the consumer unit (fuse box)**. If you cannot switch off the power, stand on dry insulating material (rubber mat, thick dry book) and push the cable or casualty clear using a **dry wooden broom handle or plastic object**.
-3. **Call 999** for any high-voltage shock, loss of consciousness, burns, or chest pain — even if the person feels fine afterwards (hidden heart-rhythm risk).
-4. Once isolated and safe, check breathing and start **CPR** if needed; cool any entry/exit burns under cool running water for 20 minutes — see [[first-aid-lifesaving|Top Life-Saving First Aid Protocols]].
+## 2. Electric shock
+1. **Do not touch the person** while they may still be touching the power source.
+2. **Switch off the power straight away** at the wall socket or the **main switch on the fuse box (consumer unit)**. If you cannot turn the power off, stand on dry insulating material (a rubber mat or thick dry book) and push the cable or person clear with a **dry wooden broom handle or plastic object**.
+3. **Call 999** for any high-voltage shock, loss of consciousness, burns, or chest pain — even if they seem fine afterwards (hidden heart-rhythm risk).
+4. Once safe, check breathing and start **CPR** if needed. Cool any burns under cool running water for **20 minutes** — see [[first-aid-lifesaving|First Aid & CPR]].
 
-## 3. Suspected Spinal or Neck Injury
-Suspect after falls from height, diving accidents, road collisions, or heavy impacts to the head/back.
-1. **Call 999 immediately.**
-2. **Do NOT move the casualty** unless they are in immediate danger (fire, rising water) or their airway is blocked.
-3. Keep their **head and neck still in the exact position found** — kneel behind their head and gently support either side of the head with your hands (do not pull or twist the neck).
-4. **Airway overrides spine**: If they vomit or stop breathing normally, gently roll them (keeping head, neck, and torso aligned) to clear the airway or start CPR.
+## 3. Suspected neck or spinal injury
+Suspect this after a fall from height, diving accident, road crash, or heavy blow to the head or back.
+1. **Call 999 straight away.**
+2. **Do not move the person** unless they are in immediate danger (fire, rising water) or their airway is blocked.
+3. Keep their **head and neck still in the exact position found**. Kneel behind their head and support both sides gently with your hands — do not pull or twist the neck.
+4. **Airway comes first**: If they vomit or stop breathing normally, gently roll them onto their side (keeping head, neck, and body in line) to clear the airway or start CPR.
 
-## 4. Fractures & Dislocations (Leg, Arm, Ankle, Wrist)
-Signs: Severe pain, swelling, bruising, deformity, inability to move or bear weight, bone piercing skin (open fracture).
-1. **Immobilise the limb in the position found** using rolled coats, cushions, or a sling — **never try to straighten a bent limb or pop a joint back in**.
-2. **Open fracture** (bone visible through skin): Cover gently with a sterile dressing and control bleeding around the bone without pressing directly on the bone ends. **Call 999.**
-3. **Give nil by mouth** (no food or drink in case emergency surgery is needed).
-4. **Call 999** for suspected thigh/femur, pelvis, hip, rib (with breathing difficulty), or open fractures; otherwise attend A&E / Urgent Treatment Centre.
+## 4. Broken bones (fractures) and dislocations
+Signs: Severe pain, swelling, bruising, bent or unnatural shape, unable to move or bear weight, or bone sticking through the skin (open fracture).
+1. **Keep the limb still in the position found** using rolled coats, cushions, or a sling. **Never try to straighten a bent limb or push a joint back in.**
+2. **Open fracture** (bone visible through skin): Cover gently with a clean dressing and press around the wound to slow bleeding — **do not press on the bone ends**. **Call 999.**
+3. **Give nothing to eat or drink** in case they need emergency surgery.
+4. **Call 999** for a suspected thigh (femur), pelvis, hip, open fracture, or rib injury with breathing trouble. For other breaks, go to A&E or an Urgent Treatment Centre.
 
 ## 5. Nosebleeds
-1. **Sit upright and lean forward** (never tilt the head back — blood drains into the throat and causes vomiting).
-2. **Pinch the soft part of the nose** just above the nostrils firmly for **10 to 15 minutes** without letting go, breathing through the mouth.
-3. Spit out any blood in the mouth; place a wrapped ice pack on the bridge of the nose or back of neck.
-4. **Go to A&E / call 999** if bleeding continues past **20 minutes**, follows a head injury, or the person is on blood thinners and bleeding heavily.
+1. **Sit upright and lean forward.** Never tilt the head back — blood runs down the throat and causes vomiting.
+2. **Pinch the soft part of the nose** just above the nostrils firmly for **10 to 15 minutes** without letting go. Breathe through the mouth.
+3. Spit out any blood in the mouth. Hold a wrapped ice pack on the bridge of the nose or back of the neck.
+4. **Go to A&E or call 999** if bleeding lasts longer than **20 minutes**, follows a head injury, or the person takes blood thinners and is bleeding heavily.
 
-## 6. Bites, Stings, Eye Injuries & Wounds
-- **Animal / human bites**: Wash thoroughly with warm soapy water, control bleeding, remove rings/watches before swelling starts, and call **111** or attend Urgent Treatment (infection / tetanus / antibiotics risk).
-- **Insect stings & adder bites**: For bee stings, **scrape the stinger out sideways** with a bank card (do not squeeze tweezers on the venom sac) and watch for anaphylaxis. For a suspected **UK adder bite**, keep the limb still, remove rings, and **call 999 / go to A&E** (never cut, suck, or tourniquet).
-- **Eye injuries**: For **chemical splashes**, flush with clean running water for **at least 20 minutes** (tilt head so water runs away from the good eye) and go to A&E. For an **embedded object**, **do not remove it** — cover both eyes lightly to stop eye movement and call **999** / go to A&E.
-- **Severe bleeding & shock**: Apply firm direct pressure, never pull out embedded objects, and treat for shock — see [[first-aid-lifesaving#5-severe-bleeding-shock|Severe Bleeding & Shock]].
+## 6. Bites, stings, eye injuries and wounds
+- **Animal or human bites**: Wash well with warm soapy water, stop bleeding, remove rings or watches before swelling starts, and call **111** or visit an Urgent Treatment Centre (infection and tetanus risk).
+- **Insect stings and adder bites**: For bee stings, **scrape the stinger out sideways** with a bank card (do not squeeze the venom sac with tweezers) and watch for severe allergic reaction. For a suspected **UK adder bite**, keep the limb still, remove rings, and **call 999 or go to A&E** (never cut, suck, or use a tourniquet).
+- **Eye injuries**: For **chemical splashes**, flush with clean running water for **at least 20 minutes** (tilt the head so water runs away from the good eye) and go to A&E. For an **object stuck in the eye**, **do not remove it** — cover both eyes lightly to stop eye movement and call **999** or go to A&E.
+- **Severe bleeding and shock**: Press firmly on the wound, never pull out stuck objects, and treat for shock — see [[first-aid-lifesaving#5-severe-bleeding-shock|Severe bleeding & shock]].

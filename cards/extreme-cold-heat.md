@@ -1,5 +1,5 @@
 ---
-title: "Extreme Cold & Heatwaves"
+title: "Extreme Cold & Heat"
 category: "Weather & Hazards"
 urgency: "high"
 priority: 70
@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - "999 — Heatstroke, severe hypothermia, or collapse"
   - "111 — NHS 111 (heat exhaustion or cold-related illness)"
-summary: "Recognising and treating hypothermia, frozen pipes, heat exhaustion, and life-threatening heatstroke."
+summary: "How to spot and treat hypothermia, stop pipes freezing, and handle heat exhaustion and life-threatening heatstroke."
 keywords:
   - cold
   - hypothermia
@@ -26,34 +26,34 @@ keywords:
   - pipes
 ---
 
-## 1. Extreme Cold & Hypothermia
-Target indoor temperature for vulnerable people is **at least 18 °C**. If heating fails, huddle in one room — see [[off-grid-cooking-heating|Off-Grid Cooking & Heating Safety]].
+## 1. Extreme cold and hypothermia
+Keep indoor rooms at **at least 18 °C** for vulnerable people. If your heating fails, stay together in one room — see [[off-grid-cooking-heating|Cooking & Heating Without Power]].
 
-### Hypothermia Signs (Core Temp < 35 °C)
-- Shivering, pale/cold/dry skin, slurred speech, slow breathing, confusion, drowsiness.
-- **Warning**: Stopping shivering while still cold is a sign of **severe hypothermia** — call **999** immediately.
+### Signs of hypothermia (body temperature under 35 °C)
+- Shivering, pale cold dry skin, slurred speech, slow breathing, confusion, and drowsiness.
+- **Warning**: If a cold person **stops shivering**, they may have **severe hypothermia** — call **999** straight away.
 
-### Hypothermia First Aid
-1. Move the casualty indoors or out of wind/wet and **remove wet clothing** immediately.
-2. Wrap in dry layers, blankets, or a sleeping bag; cover the head and insulate from cold floors.
-3. Give **warm (not boiling) sweet drinks** and high-energy food **only if fully conscious and able to swallow**.
-4. **Do NOT** put them in a hot bath, apply direct hot water bottles to skin, rub limbs, or give alcohol (causes cold blood from limbs to rush to the heart).
+### Hypothermia first aid
+1. Move the person indoors or out of the wind and rain. **Remove wet clothes** straight away.
+2. Wrap them in dry layers, blankets, or a sleeping bag. Cover their head and put insulation under them to block cold floors.
+3. Give **warm (not boiling) sweet drinks** and high-energy food **only if they are fully awake and able to swallow**.
+4. **Do not** put them in a hot bath, put hot water bottles directly on their skin, rub their arms or legs, or give them alcohol (this sends cold blood rushing back to the heart).
 
-### Prevent Burst Pipes
-- Know where your **internal water stopcock** is located. If a pipe bursts, see [[storms-burst-pipes|Storms, High Winds & Burst Pipes]].
-- If the house will stay below freezing with no heating, turn off the stopcock and drain taps to avoid burst pipes when the thaw arrives.
+### Stop pipes from bursting
+- Know where your **internal water stopcock** is. If a pipe bursts, see [[storms-burst-pipes|Storms & Burst Pipes]].
+- If your home will stay below freezing with no heating, turn off the stopcock and drain the taps before the thaw arrives.
 
 ---
 
-## 2. Extreme Heat & Heatstroke
+## 2. Extreme heat and heatstroke
 
-### Keep the House Cool
-- **Close curtains/blinds** on sun-facing windows during the day.
-- Keep windows **shut** when outside air is hotter than inside; open them wide at night once outside air cools.
-- Drink cool water regularly (avoid excess alcohol or caffeine); apply cool damp cloths to neck, wrists, and armpits.
+### Keep your home cool
+- **Close curtains or blinds** on sunny windows during the day.
+- Keep windows **shut** when the outside air is hotter than inside. Open them wide at night once the outside air cools.
+- Drink cool water regularly (limit alcohol and caffeine). Put cool damp cloths on your neck, wrists, and armpits.
 
-### Heat Exhaustion vs Heatstroke (NHS)
-| Feature | Heat Exhaustion (Urgent Cooling) | Heatstroke (Call 999 Immediately) |
+### Heat exhaustion vs heatstroke (NHS)
+| Feature | Heat exhaustion (cool down urgently) | Heatstroke (call 999 straight away) |
 | :--- | :--- | :--- |
-| **Signs** | Headache, dizziness, heavy sweating, cramps, nausea, fast pulse, thirst | Still unwell after 30 min cooling, **confusion/disorientation**, **not sweating despite feeling hot**, temperature **>= 40 °C**, fits, or loss of consciousness |
-| **Action** | Move to cool place, lie down with legs raised, give water/rehydration drink, cool skin with wet sponge/fan | **Call 999 immediately**, cool aggressively (cold wet sheets/ice packs to neck, armpits, groin), place in recovery position if unconscious |
+| **Signs** | Headache, dizziness, heavy sweating, cramps, nausea, fast pulse, thirst | Still unwell after **30 minutes** of cooling, **confusion**, **not sweating despite feeling hot**, temperature **40 °C or higher**, fits, or unconsciousness |
+| **Action** | Move to a cool place, lie down with legs raised, drink water or rehydration fluids, cool skin with a wet sponge and fan | **Call 999 straight away.** Cool aggressively (cold wet sheets or ice packs to neck, armpits, and groin). Put them in the recovery position if unconscious. |

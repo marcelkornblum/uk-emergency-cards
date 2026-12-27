@@ -1,5 +1,5 @@
 ---
-title: "Emergency Sanitation & Hygiene"
+title: "Emergency Toilets & Hygiene"
 category: "Water & Sanitation"
 urgency: "standard"
 priority: 90
@@ -8,7 +8,7 @@ source_url: "https://www.gov.uk/government/organisations/uk-health-security-agen
 last_verified: "2026-12-27"
 emergency_numbers:
   - "111 — NHS 111 (persistent diarrhoea, vomiting, or infection)"
-summary: "Bucket flushing, twin-bucket dry toilets when sewers fail, hand hygiene, and safe waste disposal."
+summary: "How to flush toilets with grey water, build a twin-bucket toilet if sewers fail, wash hands, and disinfect surfaces."
 keywords:
   - sanitation
   - toilet
@@ -21,23 +21,23 @@ keywords:
   - diarrhoea
 ---
 
-## 1. If Mains Water Is Off (But Sewers Still Work)
+## 1. If mains water is off (but sewers still work)
 You can still flush a normal toilet using **grey water** (bath water, rainwater, or washing-up water):
-- Pour **half a bucket (~5 litres)** rapidly straight into the toilet bowl (not the cistern) to trigger the siphon flush.
-- **Do NOT flush** if local sewers are flooded or authorities announce a sewage outage — water will back up into ground-floor drains.
+- Pour **half a bucket (about 5 litres)** quickly straight into the toilet bowl (not the cistern) to flush it.
+- **Do not flush** if local sewers are flooded or water companies announce a sewage outage — waste water will back up into ground-floor drains.
 
-## 2. Twin-Bucket Emergency Toilet (If Sewers Fail)
-Separating **liquid (urine)** and **solid (faeces)** dramatically reduces odour and disease risk.
+## 2. Twin-bucket toilet (if sewers fail)
+Keeping **urine** and **solid waste** separate cuts smell and stops disease spreading.
 
-1. **Bucket 1 (Solids)**: Line a sturdy 15–20 litre bucket with **two heavy-duty bin bags**. After each use, sprinkle a scoop of **cat litter, sawdust, dry soil, or shredded paper** on top to absorb moisture and odour. Keep a tight lid on between uses.
-2. **Bucket 2 (Urine)**: Use a separate lidded bucket or bottle. Urine is generally sterile — dilute 1:10 with water and dispose on soil/grass away from vegetable beds and watercourses (or store sealed until collection).
-3. **Never** use household toilet chemicals containing formaldehyde if disposing of waste later; plain bleach spray or absorbent dry cover is safer.
-4. Tie full solid bags tightly, double-bag, and store in a **sealed outdoor wheelie bin** away from animals and sun until municipal waste collection resumes.
+1. **Bucket 1 (solid waste)**: Line a sturdy 15 to 20 litre bucket with **two heavy-duty bin bags**. After each use, cover waste with a scoop of **cat litter, sawdust, dry soil, or shredded paper** to soak up moisture and smell. Keep a tight lid on between uses.
+2. **Bucket 2 (urine)**: Use a separate lidded bucket or bottle. Urine is usually sterile — dilute **1 part urine to 10 parts water** and pour on soil or grass away from vegetable beds and streams, or store sealed until collection.
+3. **Never** use household toilet chemicals containing formaldehyde if you will dispose of waste later. Plain bleach spray or dry cover material is safer.
+4. Tie full solid-waste bags tightly, double-bag them, and store them in a **sealed outdoor wheelie bin** away from animals and direct sun until bin collections restart.
 
-## 3. Hand Hygiene (Most Critical Infection Control)
-Poor hand hygiene is the #1 cause of gastroenteritis outbreaks during multi-day utility outages.
+## 3. Hand washing (stops stomach bugs spreading)
+Poor hand hygiene is the main cause of stomach-bug (gastroenteritis) outbreaks when water is off.
 - Wash hands with **soap and safe water for 20 seconds** after using the toilet, changing nappies, handling waste, and before preparing or eating food.
-- If water is scarce, use **alcohol hand sanitiser (>= 60% alcohol)** — note that alcohol gel does **not** kill norovirus or work well on visibly muddy/soiled hands; wash visible dirt off first with a small pour of soapy water.
+- If water is scarce, use **alcohol hand gel (at least 60% alcohol)**. Alcohol gel does **not** kill norovirus and does not work well on visibly muddy or dirty hands — wash off visible dirt first with a small pour of soapy water.
 
-## 4. Surface Disinfection Solution
-To disinfect soiled surfaces or toilet rims, mix **1 part standard 5% household bleach to 50 parts water** (approx. **20 ml / 4 teaspoons per litre**). Leave wet for 5 minutes before wiping. **Never mix bleach with ammonia, vinegar, or toilet descalers** (produces toxic chlorine gas).
+## 4. Disinfecting surfaces
+To disinfect soiled surfaces or toilet rims, mix **1 part standard 5% household bleach to 50 parts water** (about **20 ml or 4 teaspoons per litre**). Leave the surface wet for **5 minutes** before wiping. **Never mix bleach with ammonia, vinegar, or toilet descalers** — it makes toxic chlorine gas.

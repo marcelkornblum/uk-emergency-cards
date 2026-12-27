@@ -1,5 +1,5 @@
 ---
-title: "Radiation, Chemical & Nuclear Shelter"
+title: "Chemical & Radiation Shelter"
 category: "Critical Safety"
 urgency: "critical"
 priority: 210
@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - "999 — Emergency Services (life-threatening exposure)"
   - "111 — NHS 111 (non-urgent exposure advice)"
-summary: "Go in, Stay in, Tune in: sheltering, decontamination, fallout decay timing, and potassium iodide rules."
+summary: "Go in, stay in, tune in: sealing your home, washing off dust, fallout decay times, and potassium iodide rules."
 keywords:
   - cbrn
   - chemical
@@ -23,37 +23,37 @@ keywords:
   - go in stay in tune in
 ---
 
-> [!CAUTION] Golden Rule: GO IN — STAY IN — TUNE IN
-> Getting inside a substantial building quickly provides the single largest reduction in chemical, biological, and radiological exposure.
+> [!CAUTION] Golden rule: GO IN — STAY IN — TUNE IN
+> Getting inside a solid building quickly is the best way to cut chemical, biological, and radiation exposure.
 
-## 1. Go In & Seal Up (First 10–15 Minutes)
-- Move immediately into the **nearest solid building** (brick, stone, or concrete). Do not try to outrun a plume or fallout cloud in a car — vehicles provide very little shielding.
-- **Close all exterior doors, windows, trickle vents, and chimneys.**
-- **Switch off** mechanical ventilation, extractor fans, air conditioning, and tumble dryers that draw outside air.
-- For **radiological fallout**, move to the **most central, windowless room** or basement, as far from exterior walls and the roof as possible (middle floors of a multi-storey building or ground-floor interior hallway/under-stairs cupboard).
+## 1. Go in and seal up (first 10 to 15 minutes)
+- Go straight into the **nearest solid building** (brick, stone, or concrete). **Do not** try to outrun a gas cloud or fallout in a car — vehicles give very little protection.
+- **Close all outside doors, windows, trickle vents, and chimneys.**
+- **Switch off** extractor fans, air conditioning, ventilation units, and tumble dryers that pull in outside air.
+- For **radiation fallout**, move to the **most central, windowless room** or basement, as far from outside walls and the roof as possible (middle floors of a tall building, or a ground-floor inner hallway or under-stairs cupboard).
 
-## 2. Decontamination (If You Were Outside in a Plume or Dust)
-1. **Remove outer clothing** carefully before entering your shelter room — this removes **up to 90%** of surface contamination. Seal clothing in a plastic bag and place it outside or in an isolated lobby.
-2. **Wash skin and hair** with **warm water and plain soap** (gently, do not scrub raw).
-3. **Do NOT use hair conditioner** — conditioner binds radioactive dust to hair.
+## 2. Washing off dust or chemicals (if you were outside)
+1. **Take off outer clothes** carefully before entering your shelter room — this removes **up to 90%** of surface dust. Seal the clothes in a plastic bag and leave it outside or in an isolated hallway.
+2. **Wash skin and hair** gently with **warm water and plain soap** (do not scrub skin raw).
+3. **Do not use hair conditioner** — it makes radioactive dust stick to hair.
 4. Rinse eyes and nose with clean water or saline.
-5. Blow your nose and gently wipe eyelids and ears with a damp cloth.
+5. Blow your nose and wipe eyelids and ears gently with a damp cloth.
 
-## 3. Fallout Timing & Shelter Duration
-Radioactive fallout decays rapidly (roughly **10x less intense** for every **7x increase in time** — the 7-10 rule):
+## 3. Fallout decay timing (how long to stay inside)
+Radioactive fallout loses strength quickly (about **10 times weaker** every **7 times longer** — the 7-10 rule):
 
-| Time After Detonation / Release | Approximate Fallout Intensity | Action |
+| Time after release | Fallout strength | What to do |
 | :--- | :--- | :--- |
-| **1 hour** | 100% (peak danger) | Stay strictly inside deep shelter |
-| **7 hours** | ~10% | Remain sheltered |
-| **24–48 hours** | ~1–2% | Stay inside minimum **24–48 hours** unless official broadcasts direct evacuation |
-| **2 weeks** | ~0.1% | Follow official UKHSA / local authority clearance instructions |
+| **1 hour** | 100% (peak danger) | Stay strictly inside your inner shelter |
+| **7 hours** | About 10% | Stay sheltered |
+| **24 to 48 hours** | About 1 to 2% | Stay inside for at least **24 to 48 hours** unless official broadcasts tell you to leave |
+| **2 weeks** | About 0.1% | Follow official UKHSA and council clearance advice |
 
-## 4. Food, Water & Potassium Iodide
-- **Sealed food and bottled water** inside the house remain safe to consume (wipe the outside of tins/bottles with a damp cloth before opening).
-- **Mains tap water** is safe unless water authorities announce contamination; fill clean containers early if safe to do so.
-- **Do not eat** exposed garden produce, rainwater, or unpacked outdoor food until cleared.
-- **Potassium iodide (KI) tablets**: Only take if **explicitly instructed by UKHSA / emergency broadcasts** (they only protect the thyroid from radioactive iodine-131, not other radiation, and carry medical risks if misused).
+## 4. Food, water and potassium iodide
+- **Sealed food and bottled water** inside the house stay safe to use. Wipe the outside of tins and bottles with a damp cloth before opening.
+- **Mains tap water** is safe unless water companies say it is contaminated. Fill clean containers early if safe to do so.
+- **Do not eat** exposed garden produce, rainwater, or open outdoor food until officials say it is safe.
+- **Potassium iodide (KI) tablets**: Take them **only if UKHSA or emergency broadcasts tell you to**. They only protect the thyroid from radioactive iodine-131, not other radiation, and can cause harm if misused.
 
-## 5. Tune In
-- Monitor battery/wind-up radio for official UKHSA and GOV.UK instructions. See [[uk-emergency-broadcasts|UK Emergency Broadcast Frequencies & Alerts]].
+## 5. Tune in
+- Listen to a battery or wind-up radio for official UKHSA and GOV.UK instructions. See [[uk-emergency-broadcasts|Emergency Radio & Alerts]].

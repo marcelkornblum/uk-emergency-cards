@@ -1,5 +1,5 @@
 ---
-title: "Drinking Water & Bleach Purification"
+title: "Safe Drinking Water"
 category: "Water & Sanitation"
 urgency: "high"
 priority: 40
@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - "111 — NHS 111 (persistent vomiting, diarrhoea, or dehydration)"
   - "Water outage — Contact your regional UK water supplier (no single national number)"
-summary: "Daily water needs, emergency home sources, boiling protocol, and exact unscented household bleach dosing."
+summary: "Daily water needs, safe emergency water sources at home, boiling rules, and exact unscented bleach doses."
 keywords:
   - water
   - no water
@@ -25,36 +25,36 @@ keywords:
   - dehydration
 ---
 
-## 1. Daily Water Allowance
+## 1. How much water you need each day
 - **Minimum for drinking**: **2.5 to 3 litres per person per day** (more in hot weather, illness, pregnancy, or breastfeeding).
-- **Cooking & basic hygiene**: Aim for **10 litres per person per day** if supplies allow.
-- Do not ration drinking water below survival needs — drink what you need today and find more for tomorrow.
+- **Cooking and basic washing**: Aim for **10 litres per person per day** if you have enough.
+- **Do not ration drinking water** below what your body needs. Drink what you need today and find more for tomorrow.
 
-## 2. Safe Emergency Water Sources at Home
-If mains pressure drops, **fill clean containers, pots, and the bath immediately** (bath water is for flushing/washing unless disinfected).
-- **Safe to drink without treatment**: Sealed bottled water, liquid from tinned fruit/vegetables, melted ice cubes.
-- **Safe after disinfection**: Cold water tank (only if covered and clean), uncontaminated rainwater.
-- **Never drink**: Radiator water, hot water cylinder water (often contains chemical inhibitors or lead/sediment), floodwater, or water smelling of fuel/chemicals.
+## 2. Emergency water sources at home
+If tap pressure drops, **fill clean containers, pots, and the bath straight away** (use bath water for flushing and washing unless you disinfect it).
+- **Safe to drink without treatment**: Sealed bottled water, liquid from tinned fruit or vegetables, melted ice cubes.
+- **Safe after boiling or disinfection**: Covered, clean cold-water tank, or clean rainwater.
+- **Never drink**: Radiator water, hot-water cylinder water (may contain chemicals or sediment), floodwater, or water smelling of fuel or chemicals.
 
-## 3. Method A — Boiling (Gold Standard)
+## 3. Method A — Boiling (safest method)
 Boiling kills **bacteria, viruses, and parasites** (including *Cryptosporidium*).
-1. If water is cloudy, let sediment settle and **filter through a clean coffee filter, cloth, or paper towel** first.
-2. Bring water to a **rolling boil for at least 1 minute** (3 minutes above 2,000 m).
-3. Let it cool naturally in a clean, covered container. Improve flat taste by pouring back and forth between two clean containers.
+1. If the water is cloudy, let dirt settle and **filter it through a clean coffee filter, cloth, or paper towel** first.
+2. Bring the water to a **rolling boil for at least 1 minute** (3 minutes if above 2,000 metres).
+3. Let it cool naturally in a clean, covered container. Pour it back and forth between two clean containers to improve the flat taste.
 
-## 4. Method B — Unscented Household Bleach Disinfection
-Use **only** plain, unscented household bleach containing **sodium hypochlorite** (check the label — **never** use thick, gel, scented, colour-safe, or added-detergent bleach).
+## 4. Method B — Unscented household bleach
+Use **only** plain, unscented household bleach containing **sodium hypochlorite**. Check the label — **never** use thick, gel, scented, colour-safe, or added-detergent bleach.
 
-> [!WARNING] Check the Percentage & Filter Cloudy Water First
-> Many UK supermarket thin bleaches only state `<5% chlorine-based bleaching agents` without an exact percentage — if the exact `%` is not printed on the bottle, **boil the water or use water purification tablets instead**. Always filter cloudy water through clean cloth before dosing (and note bleach is less effective against *Cryptosporidium* than boiling).
+> [!WARNING] Check the exact percentage and filter cloudy water first
+> Many UK supermarket thin bleaches only say `<5% chlorine-based bleaching agents` without an exact percentage. If the exact `%` is not printed on the bottle, **boil the water or use water purification tablets instead**. Always filter cloudy water through clean cloth before adding bleach. Bleach is less effective against *Cryptosporidium* than boiling.
 
-| Bleach Concentration (Label) | Per 1 Litre (Clear Water) | Per 5 Litres (Clear Water) | Per 20 Litres (Clear Water) |
+| Bleach strength (on label) | Per 1 litre (clear water) | Per 5 litres (clear water) | Per 20 litres (clear water) |
 | :--- | :--- | :--- | :--- |
 | **~5% sodium hypochlorite** (standard thin UK bleach) | **2 drops** (~0.1 ml) | **10 drops** (~0.5 ml) | **40 drops** (~2 ml) |
 | **~2.5% sodium hypochlorite** (dilute value bleach) | **4 drops** (~0.2 ml) | **20 drops** (~1.0 ml) | **80 drops** (~4 ml) |
 | **~8.25% sodium hypochlorite** (concentrated) | **1 drop** (~0.05 ml) | **5 drops** (~0.25 ml) | **20 drops** (~1.0 ml) |
 
 1. Stir well and **wait at least 30 minutes** before drinking.
-2. After 30 minutes, the water should have a **faint chlorine smell**. If it does not, repeat the dose once and wait another 15 minutes.
-3. If the water was cloudy even after filtering, **double the dose** and wait 30 minutes.
-4. **Water purification tablets** (e.g. Oasis / Aquatabs): Follow the exact litre ratio printed on the blister pack.
+2. After 30 minutes, the water should have a **faint chlorine smell**. If it does not, repeat the dose once and wait another **15 minutes**.
+3. If the water is still cloudy after filtering, **double the dose** and wait **30 minutes**.
+4. **Water purification tablets** (such as Oasis or Aquatabs): Follow the exact litre ratio printed on the packet.

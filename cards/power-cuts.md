@@ -1,5 +1,5 @@
 ---
-title: "Power Cuts & Blackouts"
+title: "Power Cuts"
 category: "Utilities & Home"
 urgency: "high"
 priority: 20
@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - "105 — Free national power cut helpline (24/7)"
   - "999 — Downed or sparking power lines (stay at least 10m clear)"
-summary: "Reporting outages, protecting appliances, preserving phone batteries, and staying safe during multi-day blackouts."
+summary: "How to report a power cut, protect appliances, save phone battery, and stay safe until electricity returns."
 keywords:
   - power cut
   - blackout
@@ -22,27 +22,27 @@ keywords:
   - priority services register
 ---
 
-## 1. First 10 Minutes
-1. **Check whether it is only your home**: Check your consumer unit (fuse box) for tripped switches and look whether street lights or neighbours have power.
-2. **Report the outage**: Call **105** (free from mobiles and landlines) to reach your local Distribution Network Operator.
-3. **Unplug sensitive electronics** (TVs, computers, microwaves) to protect them from power-restoration surges.
-4. **Leave one light switch ON** so you know immediately when mains power returns.
-5. **Keep fridge and freezer doors closed** immediately — see [[food-fridge-freezer|Fridge, Freezer & Food Safety]].
+## 1. First 10 minutes
+1. **Check if it is only your home**: Look at your fuse box (consumer unit) for tripped switches and check if street lights or neighbours have power.
+2. **Report the power cut**: Call **105** (free from mobiles and landlines) to reach your local electricity network.
+3. **Unplug sensitive appliances** (TVs, computers, microwaves) to protect them from power surges when electricity returns.
+4. **Leave one light switch ON** so you know straight away when power is back.
+5. **Keep fridge and freezer doors shut** — see [[food-fridge-freezer|Fridge, Freezer & Food Safety]].
 
-## 2. Downed Power Lines
-> [!CAUTION] Stay Away From Fallen Cables
+## 2. Fallen power lines
+> [!CAUTION] Stay clear of fallen cables
 > Treat every fallen or low-hanging cable as **live**. Keep yourself, children, and pets at least **10 metres away**, warn others, and call **999** or **105**.
 
-## 3. Lighting & Fire Safety
-- Use **LED torches, head-torches, or battery lanterns** — avoid candles wherever possible (major cause of blackout house fires).
-- Never use portable gas heaters, camping stoves, BBQs, or generators indoors (lethal carbon monoxide risk). See [[off-grid-cooking-heating|Off-Grid Cooking & Heating Safety]].
+## 3. Safe lighting and heating
+- Use **LED torches, head-torches, or battery lanterns**. Avoid candles if you can — they are a major cause of house fires during power cuts.
+- **Never** use portable gas heaters, camping stoves, BBQs, or generators indoors (lethal carbon monoxide risk). See [[off-grid-cooking-heating|Cooking & Heating Without Power]].
 
-## 4. Conserve Phone & Comms Batteries
-- Switch phones to **Low Power / Battery Saver** mode and dim screen brightness.
-- Use **SMS text messages** instead of voice calls when mobile masts are congested or running on backup batteries (texts queue and get through with far less signal).
-- Charge phones from power banks or a car USB port (only run a car engine **outdoors**, never in a garage).
-- Keep a battery/wind-up radio tuned to BBC stations — see [[uk-emergency-broadcasts|UK Emergency Broadcast Frequencies & Alerts]].
+## 4. Save phone and radio batteries
+- Switch phones to **Low Power / Battery Saver** mode and turn screen brightness down.
+- Send **text messages (SMS)** instead of making voice calls when mobile masts are busy or on backup power. Texts use far less signal and queue until sent.
+- Charge phones from power banks or a car USB port. Only run a car engine **outdoors**, never in a garage.
+- Tune a battery or wind-up radio to BBC stations for updates — see [[uk-emergency-broadcasts|Emergency Radio & Alerts]].
 
-## 5. Medical Equipment & Vulnerable People
-- If anyone in the household relies on mains-powered medical equipment (oxygen concentrators, CPAP, stairlifts) or refrigerated medicines, contact your local electricity network operator (DNO) on **105** for Priority Services Register support, or call **111** / **999** if backup batteries run low. See [[emergency-prescriptions-medicines|Emergency Prescriptions & Refrigerated Medicines]].
-- Check on elderly or vulnerable neighbours once your own household is safe.
+## 5. Medical equipment and vulnerable people
+- If anyone at home uses mains-powered medical equipment (oxygen concentrators, CPAP, stairlifts) or refrigerated medicines, call **105** for Priority Services Register support. Call **111** or **999** if backup batteries run low. See [[emergency-prescriptions-medicines|Emergency Medicines & Prescriptions]].
+- Check on elderly or vulnerable neighbours once your own home is safe.

@@ -1,5 +1,5 @@
 ---
-title: "Emergency Prescriptions & Refrigerated Medicines"
+title: "Emergency Medicines & Prescriptions"
 category: "Medical & First Aid"
 urgency: "high"
 priority: 65
@@ -9,7 +9,7 @@ last_verified: "2026-12-27"
 emergency_numbers:
   - "111 — NHS 111 (emergency prescription supply & pharmacist advice)"
   - "999 — Immediate medical crisis (e.g. severe asthma, DKA, anaphylaxis)"
-summary: "How to get an urgent NHS emergency prescription supply and safe storage rules for refrigerated medicines during power cuts."
+summary: "How to get an urgent NHS emergency prescription and keep refrigerated medicines safe during a power cut."
 keywords:
   - prescription
   - medicine
@@ -22,25 +22,25 @@ keywords:
   - refrigerated
 ---
 
-## 1. Emergency Prescription Supply (NHS)
-If you run out of a **critical regular prescription** (e.g. insulin, asthma inhalers, heart, blood-pressure, or epilepsy medication) and your GP is closed or unreachable:
+## 1. Getting an urgent NHS prescription
+If you run out of a **vital regular medicine** (such as insulin, asthma inhalers, or heart, blood-pressure, or epilepsy tablets) and your GP is closed:
 
-1. **Use NHS 111**: Visit `111.nhs.uk/emergency-prescription` (if online) or call **111** — they can arrange an urgent emergency supply to collect from an open local pharmacy.
-2. **Go directly to a community pharmacy**: A UK pharmacist can issue a short emergency supply of most regular prescription medicines if they can verify your usual dose.
-3. **What to bring**:
-   - The **original medicine box/label** (or a photo of your repeat prescription / NHS App list) showing your name, drug name, and exact dose.
+1. **Contact NHS 111**: Visit `111.nhs.uk/emergency-prescription` if online, or call **111**. They can arrange an urgent supply to collect from an open local pharmacy.
+2. **Visit a local pharmacy directly**: A UK pharmacist can give you a short emergency supply of most regular prescription medicines if they can confirm your usual dose.
+3. **Bring proof of your dose**:
+   - The **original medicine box or label** (or a photo of your repeat prescription or NHS App list) showing your name, medicine name, and exact dose.
    - Photo ID if you have it.
-4. **Controlled drugs** (e.g. strong opioids, certain ADHD or sedative medicines): Pharmacists have stricter legal limits — call **111** so an out-of-hours clinician can issue an urgent prescription.
+4. **Controlled drugs** (such as strong opioid painkillers, some ADHD medicines, or sedatives): Pharmacists face stricter legal limits. Call **111** so an out-of-hours clinician can issue an urgent prescription.
 
-## 2. Refrigerated Medicines During a Power Cut
-Keep fridge doors **firmly shut** — an unopened fridge holds safe temperature (**2–8 °C**) for **up to 4 hours** (see [[food-fridge-freezer|Fridge, Freezer & Food Safety]]).
+## 2. Refrigerated medicines during a power cut
+Keep fridge doors **firmly shut**. An unopened fridge stays at a safe temperature (**2 to 8 °C**) for **up to 4 hours** — see [[food-fridge-freezer|Fridge, Freezer & Food Safety]].
 
-| Medicine Type | Typical Room-Temperature Hold Limit | Key Safety Rule |
+| Medicine type | Room-temperature limit | Key safety rule |
 | :--- | :--- | :--- |
-| **Insulin (most UK types)** | **Up to 28 days** below **25–30 °C** (check exact leaflet) | **Never freeze** insulin — discard immediately if frozen or cloudy/clumped (when normally clear) |
-| **Adrenaline auto-injectors (EpiPen / Jext)** | Store at **room temperature** (**15–25 °C**) | Never refrigerate or freeze; check solution is clear through viewing window |
-| **Liquid antibiotics, biologics, eye drops, vaccines** | Varies widely (from hours to days) | Check the patient leaflet or call **111** / a pharmacist before using if warmed above **8 °C** for > 4 hours |
+| **Insulin (most UK types)** | **Up to 28 days** below **25 to 30 °C** (check the leaflet) | **Never freeze insulin.** Throw it away if frozen, or if clear insulin turns cloudy or clumped. |
+| **Adrenaline pens (EpiPen / Jext)** | Store at **room temperature** (**15 to 25 °C**) | **Never refrigerate or freeze.** Check the liquid looks clear through the window. |
+| **Liquid antibiotics, biologics, eye drops, vaccines** | Varies from hours to days | Check the leaflet or call **111** or a pharmacist before use if warmed above **8 °C** for more than **4 hours**. |
 
-## 3. Keeping Medicines Cool Without Power
-- Transfer critical refrigerated items into an **insulated cool bag** with ice packs wrapped in a towel — **never let vials or pens touch ice directly** (freezing ruins insulin and biologics).
-- Keep a **written list** of every household member's regular medications, exact dosages, and allergies in your grab bag — see [[evacuation-grab-bag|5-Minute Evacuation & Grab-Bag]].
+## 3. Keeping medicines cool without power
+- Move vital fridge medicines into an **insulated cool bag** with ice packs wrapped in a towel. **Never let vials or pens touch ice directly** — freezing ruins insulin and biologics.
+- Keep a **written list** of everyone's regular medicines, exact doses, and allergies in your grab bag — see [[evacuation-grab-bag|Quick Evacuation & Grab Bag]].
