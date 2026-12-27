@@ -7,8 +7,12 @@ source_name: "National Gas Emergency Service & NHS"
 source_url: "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "0800 111 999 — National Gas Emergency Service (24/7 free)"
-  - "999 — Ambulance if anyone is unconscious or struggling to breathe"
+  - number: "0800 111 999"
+    service: "Gas Emergency"
+    when: "Smell gas or suspected leak (free, 24/7)"
+  - number: "999"
+    service: "Ambulance"
+    when: "Unconscious, dizzy, or struggling to breathe"
 summary: "What to do straight away if you smell gas or your carbon monoxide alarm sounds."
 keywords:
   - gas leak

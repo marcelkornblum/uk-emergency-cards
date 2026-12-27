@@ -7,7 +7,9 @@ source_name: "Food Standards Agency (FSA) & GOV.UK"
 source_url: "https://www.food.gov.uk/safety-hygiene/food-safety-in-a-power-cut"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "111 — NHS 111 (severe food poisoning or dehydration)"
+  - number: "111"
+    service: "NHS 111"
+    when: "Severe food poisoning or dehydration"
 summary: "How long fridge and freezer food stays safe in a power cut, what to eat first, and when to throw food away."
 keywords:
   - fridge

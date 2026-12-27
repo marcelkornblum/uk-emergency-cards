@@ -7,8 +7,12 @@ source_name: "UKHSA, NHS & Met Office"
 source_url: "https://www.nhs.uk/live-well/seasonal-health/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Heatstroke, severe hypothermia, or collapse"
-  - "111 — NHS 111 (heat exhaustion or cold-related illness)"
+  - number: "999"
+    service: "Ambulance"
+    when: "Heatstroke, severe hypothermia, or collapse"
+  - number: "111"
+    service: "NHS 111"
+    when: "Heat exhaustion or cold-related illness"
 summary: "How to spot and treat hypothermia, stop pipes freezing, and handle heat exhaustion and life-threatening heatstroke."
 keywords:
   - cold

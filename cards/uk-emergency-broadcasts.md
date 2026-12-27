@@ -7,7 +7,9 @@ source_name: "GOV.UK Emergency Alerts, BBC & IOPC"
 source_url: "https://www.gov.uk/alerts"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Emergency Services only (do not call for general updates)"
+  - number: "999"
+    service: "Emergency Services"
+    when: "Immediate danger only — do not call for general updates"
 summary: "UK radio frequencies for battery or wind-up radios when internet and mobile fail, plus Emergency Alerts and Silent Solution."
 keywords:
   - radio

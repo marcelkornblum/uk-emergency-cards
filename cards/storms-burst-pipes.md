@@ -7,8 +7,12 @@ source_name: "Met Office, GOV.UK & WaterSafe"
 source_url: "https://www.metoffice.gov.uk/weather/warnings-and-advice/seasonal-advice/your-home/stay-safe-in-a-storm"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Immediate danger to life (collapsed structure, fallen tree trapping someone, live cables)"
-  - "105 — Fallen or sparking power lines / power cut"
+  - number: "999"
+    service: "Emergency Services"
+    when: "Collapsed structure, trapped person, or live cables"
+  - number: "105"
+    service: "Power Cuts"
+    when: "Fallen or sparking power lines, or power cut"
 summary: "How to stay safe during high winds and the exact steps to follow if a water pipe bursts indoors."
 keywords:
   - storm

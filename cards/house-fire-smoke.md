@@ -7,7 +7,9 @@ source_name: "London Fire Brigade & GOV.UK"
 source_url: "https://www.london-fire.gov.uk/safety/the-home/escape-plan/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Fire & Rescue Service (call from outside once clear)"
+  - number: "999"
+    service: "Fire & Rescue"
+    when: "Call once safely outside — never go back in"
 summary: "Get out, stay out, call 999: escaping smoke, flat stay-put rules, trapped-in-room drill, and kitchen or electrical fires."
 keywords:
   - fire

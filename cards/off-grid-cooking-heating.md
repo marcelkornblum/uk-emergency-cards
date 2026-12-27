@@ -7,8 +7,12 @@ source_name: "London Fire Brigade, GOV.UK & UKHSA"
 source_url: "https://www.london-fire.gov.uk/safety/the-home/carbon-monoxide-safety/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Fire Service / Ambulance (fire or carbon monoxide collapse)"
-  - "111 — NHS 111 (suspected mild CO exposure)"
+  - number: "999"
+    service: "Fire & Ambulance"
+    when: "Fire or suspected carbon monoxide collapse"
+  - number: "111"
+    service: "NHS 111"
+    when: "Suspected mild carbon monoxide exposure"
 summary: "Safe outdoor-only rules for camping stoves, BBQs, and generators, plus how to stay warm indoors without fire or carbon monoxide."
 keywords:
   - cooking

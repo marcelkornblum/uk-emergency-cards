@@ -7,8 +7,12 @@ source_name: "UKHSA, GOV.UK, Ready.gov & CDC"
 source_url: "https://www.gov.uk/guidance/radiation-emergencies-information-for-the-public"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Emergency Services (life-threatening exposure)"
-  - "111 — NHS 111 (non-urgent exposure advice)"
+  - number: "999"
+    service: "Emergency Services"
+    when: "Life-threatening exposure or medical emergency"
+  - number: "111"
+    service: "NHS 111"
+    when: "Non-urgent exposure advice"
 summary: "Go in, stay in, tune in: chemical vs radiation shelter rooms, washing off dust, fallout timing, and stable iodine rules."
 keywords:
   - cbrn

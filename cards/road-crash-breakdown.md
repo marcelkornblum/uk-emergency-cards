@@ -7,8 +7,12 @@ source_name: "National Highways, Highway Code & St John Ambulance"
 source_url: "https://nationalhighways.co.uk/road-safety/breakdowns/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Police, Ambulance, or Fire (injury, trapped, or stuck in a live lane)"
-  - "0300 123 5000 — National Highways (motorway or major A-road hazard)"
+  - number: "999"
+    service: "Emergency Services"
+    when: "Injury, trapped, or stuck in a live motorway lane"
+  - number: "0300 123 5000"
+    service: "National Highways"
+    when: "Motorway or major A-road hazard"
 summary: "How to stay safe in a motorway breakdown or road crash, protect the scene, and help casualties safely."
 keywords:
   - car crash

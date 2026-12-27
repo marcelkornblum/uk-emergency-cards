@@ -7,8 +7,12 @@ source_name: "NHS"
 source_url: "https://www.nhs.uk/nhs-services/prescriptions/emergency-prescriptions/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "111 — NHS 111 (emergency prescription supply & pharmacist advice)"
-  - "999 — Immediate medical crisis (severe asthma, diabetic emergency, or severe allergic reaction)"
+  - number: "111"
+    service: "NHS 111"
+    when: "Emergency prescription supply or pharmacist advice"
+  - number: "999"
+    service: "Ambulance"
+    when: "Severe asthma, diabetic emergency, or severe allergic reaction"
 summary: "How to get an urgent NHS emergency prescription and keep refrigerated medicines safe during a power cut."
 keywords:
   - prescription

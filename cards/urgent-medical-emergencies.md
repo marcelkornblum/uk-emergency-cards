@@ -7,8 +7,12 @@ source_name: "NHS & St John Ambulance"
 source_url: "https://www.nhs.uk/conditions/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Ambulance (life-threatening emergency)"
-  - "111 — NHS 111 (urgent medical advice)"
+  - number: "999"
+    service: "Ambulance"
+    when: "Seizure over 5 min, severe asthma, meningitis signs, or drowning"
+  - number: "111"
+    service: "NHS 111"
+    when: "Urgent medical advice when not life-threatening"
 summary: "Immediate UK first aid for seizures, asthma attacks, low blood sugar, poisoning, meningitis, and drowning."
 keywords:
   - seizure

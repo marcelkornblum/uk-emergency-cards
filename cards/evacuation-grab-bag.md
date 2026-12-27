@@ -7,8 +7,12 @@ source_name: "GOV.UK Be Ready"
 source_url: "https://beready.campaign.gov.uk/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Immediate danger to life (fire, gas explosion risk, rising floodwater)"
-  - "101 — Non-emergency Police (cordon / evacuation centre queries)"
+  - number: "999"
+    service: "Emergency Services"
+    when: "Immediate danger to life from fire, gas, or rising floodwater"
+  - number: "101"
+    service: "Non-Emergency Police"
+    when: "Cordon or evacuation centre queries"
 summary: "A fast 5-minute checklist when you have to leave home straight away for a fire, gas leak, flood, or police cordon."
 keywords:
   - evacuation

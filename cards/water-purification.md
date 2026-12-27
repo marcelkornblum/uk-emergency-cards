@@ -7,8 +7,11 @@ source_name: "GOV.UK Be Ready, UKHSA & WHO"
 source_url: "https://beready.campaign.gov.uk/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "111 — NHS 111 (persistent vomiting, diarrhoea, or dehydration)"
-  - "Water outage — Contact your regional UK water supplier (no single national number)"
+  - number: "111"
+    service: "NHS 111"
+    when: "Persistent vomiting, diarrhoea, or dehydration"
+  - service: "Regional water supplier"
+    when: "No single national UK number — check your water bill or supplier website"
 summary: "Daily water needs, safe emergency water sources at home, boiling rules, and exact unscented bleach doses."
 keywords:
   - water

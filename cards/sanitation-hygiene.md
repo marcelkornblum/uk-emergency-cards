@@ -7,7 +7,9 @@ source_name: "UKHSA & World Health Organization (WHO)"
 source_url: "https://www.gov.uk/government/organisations/uk-health-security-agency"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "111 — NHS 111 (persistent diarrhoea, vomiting, or infection)"
+  - number: "111"
+    service: "NHS 111"
+    when: "Persistent diarrhoea, vomiting, or infection"
 summary: "How to flush toilets with grey water, build a twin-bucket toilet if sewers fail, wash hands, and disinfect surfaces."
 keywords:
   - sanitation

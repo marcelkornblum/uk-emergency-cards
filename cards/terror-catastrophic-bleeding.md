@@ -7,8 +7,12 @@ source_name: "Counter Terrorism Policing (Run, Hide, Tell) & CitizenAID"
 source_url: "https://www.protectuk.police.uk/advice-and-guidance/response/run-hide-tell"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 — Police / Ambulance (silent 55 on mobile if unable to speak)"
-  - "0800 789 321 — Anti-Terrorist Hotline (non-urgent)"
+  - number: "999"
+    service: "Police & Ambulance"
+    when: "Live attack or severe injury (press 55 on mobile if unable to speak)"
+  - number: "0800 789 321"
+    service: "Anti-Terrorist Hotline"
+    when: "Report suspicious activity (non-urgent)"
 summary: "Run, Hide, Tell during a violent attack, plus life-saving bleeding control, tourniquets, and quick triage."
 keywords:
   - terror

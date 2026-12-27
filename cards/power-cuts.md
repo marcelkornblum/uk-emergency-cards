@@ -7,8 +7,12 @@ source_name: "GOV.UK Be Ready & UK Power Networks"
 source_url: "https://beready.campaign.gov.uk/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "105 — Free national power cut helpline (24/7)"
-  - "999 — Downed or sparking power lines (stay at least 10m clear)"
+  - number: "105"
+    service: "Power Cuts"
+    when: "Report a power cut or damaged power lines (free, 24/7)"
+  - number: "999"
+    service: "Emergency Services"
+    when: "Downed or sparking power lines (stay 10 m clear)"
 summary: "How to report a power cut, protect appliances, save phone battery, and stay safe until electricity returns."
 keywords:
   - power cut
