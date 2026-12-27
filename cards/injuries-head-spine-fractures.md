@@ -7,7 +7,7 @@ source_name: "NHS & St John Ambulance"
 source_url: "https://www.nhs.uk/conditions/head-injury-and-concussion/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 / 112 — Ambulance (electric shock, spinal injury, open fracture, or head red flags)"
+  - "999 — Ambulance (electric shock, spinal injury, open fracture, or head red flags)"
   - "111 — NHS 111 (minor head bumps, bites, sprains, or wound advice)"
 summary: "First aid for head and spinal injuries, broken bones, electric shock, nosebleeds, bites, stings, and eye injuries."
 keywords:

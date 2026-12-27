@@ -7,7 +7,7 @@ source_name: "World Health Organization (WHO) & NHS"
 source_url: "https://www.who.int/publications/i/item/9789241548205"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "111 (option 2) — NHS Urgent Mental Health Helpline (24/7)"
+  - "111 — NHS Urgent Mental Health Helpline (select option 2, 24/7)"
   - "116 123 — Samaritans (free 24/7 listening support)"
   - "999 — Immediate risk of self-harm or harm to others"
 summary: "Practical steps to calm and support distressed adults and children during and after an emergency."

@@ -7,7 +7,7 @@ source_name: "GOV.UK, Environment Agency & UKHSA"
 source_url: "https://www.gov.uk/help-during-flood"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 / 112 — Immediate danger to life or trapped by rising water"
+  - "999 — Immediate danger to life or trapped by rising water"
   - "0345 988 1188 — Floodline (24/7 England, Scotland, Wales)"
   - "0300 2000 100 — Northern Ireland Flooding Incident Line (24/7)"
   - "0800 80 70 60 — Environment Agency Incident Hotline (pollution / blocked rivers)"

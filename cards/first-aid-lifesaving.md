@@ -7,7 +7,7 @@ source_name: "NHS & St John Ambulance"
 source_url: "https://www.nhs.uk/conditions/first-aid/"
 last_verified: "2026-12-27"
 emergency_numbers:
-  - "999 / 112 — Ambulance (life-threatening emergency)"
+  - "999 — Ambulance (life-threatening emergency)"
   - "111 — NHS 111 (urgent medical advice)"
 summary: "Step-by-step first aid for CPR, choking, severe bleeding, burns, severe allergic reactions, stroke, heart attack, and sepsis."
 keywords:
