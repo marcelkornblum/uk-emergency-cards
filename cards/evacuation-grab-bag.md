@@ -38,7 +38,7 @@ keywords:
 - **Baby and pet basics**: Nappies, formula, bottles, pet food, and bowls.
 - **Torch and wind-up radio** if close to hand.
 
-## 3. Final minute — make the house safe (only if safe)
+## 3. Final minute — secure the house if it is safe
 - **Turn off utilities** if told to, or if leaving for a flood or long absence (water stopcock, gas valve, fuse box). **Never touch gas or electrical switches if you smell gas or are standing in water.**
 - **Close internal doors** and lock external doors and windows.
 - **Leave a short note** inside the front door, or message your out-of-area family contact to say where you are going.

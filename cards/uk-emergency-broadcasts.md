@@ -22,7 +22,7 @@ keywords:
   - comms
 ---
 
-## 1. Official UK radio stations (when internet and mobile fail)
+## 1. Official UK radio stations when internet and mobile fail
 Keep a **battery-powered or wind-up AM/FM radio** with spare batteries. During national or local emergencies, the BBC broadcasts official public safety updates.
 
 | Station | Band and frequency | What it covers |

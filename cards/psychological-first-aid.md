@@ -52,8 +52,10 @@ You do not need medical training to give practical, calm support during a crisis
 - Give them a small, safe **job to help** (holding a torch, sorting snacks) so they feel more in control.
 - Reassure them that feeling scared or upset is normal and that the adults are working to keep them safe.
 
-## 3. What NOT to do
+## 3. What not to do
 - **Do not** force someone to describe distressing events.
 - **Do not** say *"Everything will be fine"* or *"Others have it worse"*.
 - **Do not** give alcohol or unprescribed sedatives to calm someone down.
-- **Look after yourself**: Take short breaks, eat, drink water, and share tasks with other adults.
+
+## 4. Look after yourself
+- Take short breaks, eat, drink water, and share tasks with other adults so you do not burn out.

@@ -24,7 +24,7 @@ keywords:
   - ev
 ---
 
-> [!CAUTION] Live Motorway Lane — Stay Inside & Call 999
+> [!CAUTION] Live motorway lane — stay inside and call 999
 > If your car stops in a **live motorway lane** and you cannot safely get to the left-hand verge, **keep your seatbelts on**, switch on **hazard lights**, and call **999** immediately.
 
 ## 1. Motorway or fast-road breakdown (Go Left)
@@ -37,8 +37,8 @@ keywords:
 ## 2. Road crash scene safety
 1. **Park safely** well clear of the crash with **hazard lights on** before getting out. On ordinary roads (never motorways), place a warning triangle at least 45 metres behind the crash if safe.
 2. **Make vehicles safe**: Switch off car ignitions, apply handbrakes, and keep everyone away from **leaking fuel** or **undeployed airbags**. For electric or hybrid cars, **never touch damaged orange high-voltage cables**.
-3. **Do NOT move casualties** unless there is fire, rising water, or immediate danger of another impact — moving someone can worsen a spinal injury.
-4. **Call 999** and give the road number, direction of travel, nearest junction or marker-post number, number of casualties, and whether anyone is trapped.
+3. **Do not move casualties** unless there is fire, rising water, or immediate danger of another impact — moving someone can worsen a spinal injury.
+4. Call **999** and give the road number, direction of travel, nearest junction or marker-post number, number of casualties, and whether anyone is trapped.
 
 ## 3. Helping casualties while waiting for 999
 - Keep conscious casualties calm and warm in the vehicle — tell them to keep their head and neck still.

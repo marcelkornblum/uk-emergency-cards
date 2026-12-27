@@ -23,7 +23,7 @@ keywords:
   - ceiling
 ---
 
-## 1. Storms and high winds (Met Office)
+## 1. Storms and high winds
 - **Stay indoors** during peak gusts and keep away from windows and conservatories.
 - **Before the storm arrives**: Secure loose garden furniture, trampolines, bins, and ladders. Park cars away from large trees, walls, and fences. Close and latch internal doors and loft hatches.
 - **Avoid travel** unless essential. If you must drive, watch for fallen branches, exposed bridges, motorways, and high-sided vehicles. **Never** drive near fallen power lines — stay at least **10 metres clear** and call **105** or **999**.
@@ -31,7 +31,7 @@ keywords:
 
 ---
 
-## 2. If a pipe bursts indoors (WaterSafe)
+## 2. If a pipe bursts indoors
 Follow these steps in order to limit water damage and prevent electric shock:
 
 1. **Turn off the internal water stopcock** straight away. Turn it **clockwise** until tight (usually under the kitchen sink, in a utility room, or in the hallway). If it is stuck, turn off the **external stop valve** at the edge of your property.

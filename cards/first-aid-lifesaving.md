@@ -32,19 +32,20 @@ keywords:
 
 ## 1. Check the person first (DRABC)
 1. **Danger**: Check the area is safe for you and the person.
-2. **Response**: Gently shake their shoulders and ask loudly, *"Are you alright?"*
-3. **Airway**: Tilt their head back and lift their chin (two fingers under the chin, hand on the forehead). **Babies (under 1 year)**: keep the head flat in a **neutral position** — do not tilt it back.
+2. **Response**: Gently shake their shoulders and ask loudly, *"Are you alright?"* If they do not respond, move to step 3.
+3. **Airway (if unresponsive)**: Tilt their head back and lift their chin (two fingers under the chin, hand on the forehead). **Babies (under 1 year)**: keep the head flat in a **neutral position** — do not tilt it back.
 4. **Breathing**: Look, listen, and feel for **normal breathing** for up to 10 seconds. Occasional gasps are **not** normal breathing.
-5. **Call 999 / Circulation**:
-   - **Not breathing normally**: Call **999** (or **112**), send someone for a defibrillator (AED), and start **CPR straight away**.
-   - **Breathing normally but unresponsive**: Put them in the **recovery position** below, call **999**, and keep checking their breathing.
+5. **Circulation**:
+   - **If not breathing normally**: Call **999** (or **112**), send someone for a defibrillator (AED), and start **CPR straight away**.
+   - **If breathing normally but unresponsive**: Put them in the **recovery position** below, call **999**, and keep checking their breathing.
 
-## 2. Recovery position (unconscious and breathing normally)
+## 2. If unconscious and breathing normally — recovery position
 1. Kneel beside the person. Place the **arm nearest you** out at a right angle, palm facing up.
 2. Bring their **far arm** across their chest and hold the back of their hand against the cheek nearest you.
 3. Lift their **far knee** so the foot is flat on the floor, then pull the knee gently to roll them onto their side towards you.
 4. **Tilt their head back slightly** to keep the airway open. Adjust the hand under their cheek if needed, and check breathing every minute until help arrives.
-   - **Babies (under 1 year)**: Cradle the baby in your arms with their head tilted slightly downwards so fluids can drain safely.
+
+- **Babies (under 1 year)**: Do not roll them on the floor. Cradle the baby in your arms with their head tilted slightly downwards so fluids can drain safely.
 
 ## 3. Adult, child and baby CPR
 - **Adults**: Lay them flat on their back on a firm surface. Put the heel of one hand in the **centre of the chest** and interlock your other hand on top, arms straight. Push **5 to 6 cm deep** at **100 to 120 pushes per minute** (*Stayin' Alive*). Let the chest rise fully each time. **Hands-only CPR** works if you are untrained. If trained, give **30 pushes then 2 rescue breaths**.
@@ -63,10 +64,10 @@ keywords:
   2. If still choking, turn them **face up along your forearm or thigh**. Give up to **5 chest thrusts** using **two fingers** in the centre of the chest, just below the nipple line.
   3. Repeat **5 back slaps and 5 chest thrusts**. Call **999** if not cleared after 1 cycle. Start **CPR** if they become unresponsive.
 
-## 5. Severe bleeding & shock
-1. **Press firmly straight onto the wound** with a clean dressing or cloth. If blood soaks through, **do not remove the first dressing** — put another on top and keep pressing.
-2. **Objects stuck in the wound (glass, knife, metal)**: **Do not pull the object out.** Build padding up around both sides of the object and press around it, not on top of it.
-3. **Call 999** if bleeding does not stop after **10 minutes** of firm pressure, is spurting or pulsing, or is a deep wound to the chest, tummy, neck, or groin.
+## 5. Severe bleeding and shock
+1. **Press firmly straight onto the wound** with a clean dressing or cloth (unless an object is stuck in it). If blood soaks through, **do not remove the first dressing** — put another on top and keep pressing.
+2. **If an object (glass, knife, metal) is stuck in the wound**: **Do not pull it out.** Build padding up around both sides of the object and press around it, not on top of it.
+3. Call **999** if bleeding does not stop after **10 minutes** of firm pressure, is spurting or pulsing, or is a deep wound to the chest, tummy, neck, or groin.
 4. **Treat for shock**: Lay the person flat and raise their legs slightly (unless they have a head, leg, or spinal injury). Keep them warm with a coat or blanket and give them **nothing to eat or drink**.
 
 > [!TIP] Severe limb bleeding and tourniquets
@@ -78,10 +79,11 @@ keywords:
 - Remove loose clothing and jewellery near the burn, but **never peel off** anything stuck to the skin.
 - Cover loosely with **cling film** laid flat (do not wrap it tightly) or a sterile non-fluffy dressing.
 - **Do not** use ice, iced water, butter, toothpaste, or creams. **Do not** burst blisters.
-- **Call 999** or go to A&E for burns to the face, airway, hands, feet, or genitals; burns wrapping all the way round a limb or chest; burns larger than the person's palm; or any chemical or electrical burn.
+- Call **999** or go to A&E for burns to the face, airway, hands, feet, or genitals; burns wrapping all the way round a limb or chest; burns larger than the person's palm; or any chemical or electrical burn.
 
 ## 7. Severe allergic reaction (anaphylaxis)
 Signs: Swollen tongue or throat, wheezing or trouble breathing, dizziness or collapse, widespread rash.
+
 1. Inject their **adrenaline pen** (EpiPen or Jext) straight away into the **outer middle of the thigh** (it can go through clothing).
 2. Call **999** and say *"anaphylaxis"*.
 3. **Lay the person flat** with their legs raised. Let them sit up slightly only if they are struggling to breathe. **Never let them stand or walk suddenly.**

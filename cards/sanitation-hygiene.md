@@ -21,21 +21,23 @@ keywords:
   - diarrhoea
 ---
 
-## 1. If mains water is off (but sewers still work)
+## 1. If mains water is off and sewers still work
 You can still flush a normal toilet using **grey water** (bath water, rainwater, or washing-up water):
+
 - Pour **half a bucket (about 5 litres)** quickly straight into the toilet bowl (not the cistern) to flush it.
 - **Do not flush** if local sewers are flooded or water companies announce a sewage outage — waste water will back up into ground-floor drains.
 
-## 2. Twin-bucket toilet (if sewers fail)
+## 2. If sewers fail — twin-bucket toilet
 Keeping **urine** and **solid waste** separate cuts smell and stops disease spreading.
 
-1. **Bucket 1 (solid waste)**: Line a sturdy 15 to 20 litre bucket with **two heavy-duty bin bags**. After each use, cover waste with a scoop of **cat litter, sawdust, dry soil, or shredded paper** to soak up moisture and smell. Keep a tight lid on between uses.
-2. **Bucket 2 (urine)**: Use a separate lidded bucket or bottle. Urine is usually sterile — dilute **1 part urine to 10 parts water** and pour on soil or grass away from vegetable beds and streams, or store sealed until collection.
-3. **Never** use household toilet chemicals containing formaldehyde if you will dispose of waste later. Plain bleach spray or dry cover material is safer.
-4. Tie full solid-waste bags tightly, double-bag them, and store them in a **sealed outdoor wheelie bin** away from animals and direct sun until bin collections restart.
+- **Bucket 1 (solid waste)**: Line a sturdy 15 to 20 litre bucket with **two heavy-duty bin bags**. After each use, cover waste with a scoop of **cat litter, sawdust, dry soil, or shredded paper** to soak up moisture and smell. Keep a tight lid on between uses.
+- **Bucket 2 (urine)**: Use a separate lidded bucket or bottle. Urine is usually sterile — dilute **1 part urine to 10 parts water** and pour on soil or grass away from vegetable beds and streams, or store sealed until collection.
+- **Safe cleaning**: **Never** use household toilet chemicals containing formaldehyde if you will dispose of waste later. Plain bleach spray or dry cover material is safer.
+- **Storage**: Tie full solid-waste bags tightly, double-bag them, and store them in a **sealed outdoor wheelie bin** away from animals and direct sun until bin collections restart.
 
-## 3. Hand washing (stops stomach bugs spreading)
+## 3. Hand washing to stop stomach bugs
 Poor hand hygiene is the main cause of stomach-bug (gastroenteritis) outbreaks when water is off.
+
 - Wash hands with **soap and safe water for 20 seconds** after using the toilet, changing nappies, handling waste, and before preparing or eating food.
 - If water is scarce, use **alcohol hand gel (at least 60% alcohol)**. Alcohol gel does **not** kill norovirus and does not work well on visibly muddy or dirty hands — wash off visible dirt first with a small pour of soapy water.
 

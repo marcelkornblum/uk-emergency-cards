@@ -42,20 +42,20 @@ keywords:
 - If you cannot speak, dial **999** and press **55** when prompted (UK mobile Silent Solution).
 - When armed police arrive, keep your hands visible, obey instructions straight away, and make no sudden movements.
 
-## 4. Stopping severe bleeding (CitizenAID)
-Only treat injured people once you are in a safer place. Severe arterial bleeding can kill in **3 to 5 minutes**.
+## 4. Stopping severe bleeding
+Only treat injured people once you are in a safer place. Heavy, spurting bleeding can kill in **3 to 5 minutes**.
 
 1. **Press hard straight onto the wound** with a dressing, clean cloth, or clothing. **Do not lift it to check.**
-2. **Pack deep wounds (groin, armpit, or base of neck)**: Push clean cloth or gauze firmly into the wound and keep pressing hard without stopping.
-3. **Use a tourniquet (arms or legs only)** if direct pressure fails or a limb is severed:
+2. **If the wound is deep in the groin, armpit, or base of the neck**: Push clean cloth or gauze firmly into the wound and keep pressing hard without stopping.
+3. **If arm or leg bleeding does not stop with direct pressure (or a limb is severed)**: Use a tourniquet:
    - Place it **high and tight** above the wound (never over a joint).
    - Tighten until bright-red bleeding **stops completely** (this will hurt — do not loosen it).
    - Write the exact **time applied** on the tourniquet or the person's forehead.
    - **Never remove** a tourniquet once on — leave that to hospital teams.
-   - **If you have no commercial tourniquet**: Keep packing the wound and pressing hard. Only improvise a windlass tourniquet using a **wide (at least 4 cm) cloth or scarf and a rigid stick** — never use wire, string, or a belt.
+   - **If you have no commercial tourniquet**: Keep packing the wound and pressing hard. Only improvise a twist-tightened (windlass) tourniquet using a **wide (at least 4 cm) cloth or scarf and a rigid stick** — never use wire, string, or a belt.
 4. **Keep the person warm**: Lay them flat, put insulation between them and cold ground, and cover them with coats or a foil blanket to reduce shock.
 
-## 5. Multiple casualties (quick triage)
+## 5. If several people are hurt — who to help first (triage)
 - **Not breathing** after opening the airway: Move on straight away if others need life-saving help.
 - **Life-threatening bleeding**: Stop the bleeding first (pressure, wound packing, or tourniquet).
 - **Unconscious but breathing**: Put them in the recovery position to protect their airway.

@@ -32,15 +32,15 @@ keywords:
 - **Switch off** extractor fans, air conditioning, ventilation units, and tumble dryers that pull in outside air.
 - For **radiation fallout**, move to the **most central, windowless room** or basement, as far from outside walls and the roof as possible (middle floors of a tall building, or a ground-floor inner hallway or under-stairs cupboard).
 
-## 2. Washing off dust or chemicals (if you were outside)
+## 2. If you were outside — wash off dust or chemicals
 1. **Take off outer clothes** carefully before entering your shelter room — this removes **up to 90%** of surface dust. Seal the clothes in a plastic bag and leave it outside or in an isolated hallway.
 2. **Wash skin and hair** gently with **warm water and plain soap** (do not scrub skin raw).
 3. **Do not use hair conditioner** — it makes radioactive dust stick to hair.
 4. Rinse eyes and nose with clean water or saline.
 5. Blow your nose and wipe eyelids and ears gently with a damp cloth.
 
-## 3. Fallout decay timing (how long to stay inside)
-Radioactive fallout loses strength quickly (about **10 times weaker** every **7 times longer** — the 7-10 rule):
+## 3. How long to stay inside (fallout decay times)
+Radioactive fallout loses strength quickly. Every time the hours multiply by 7, fallout drops to a tenth of its strength (for example, 1 hour -> 7 hours -> 48 hours):
 
 | Time after release | Fallout strength | What to do |
 | :--- | :--- | :--- |

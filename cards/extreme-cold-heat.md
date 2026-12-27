@@ -52,8 +52,8 @@ Keep indoor rooms at **at least 18 °C** for vulnerable people. If your heating 
 - Keep windows **shut** when the outside air is hotter than inside. Open them wide at night once the outside air cools.
 - Drink cool water regularly (limit alcohol and caffeine). Put cool damp cloths on your neck, wrists, and armpits.
 
-### Heat exhaustion vs heatstroke (NHS)
+### Heat exhaustion vs heatstroke
 | Feature | Heat exhaustion (cool down urgently) | Heatstroke (call 999 straight away) |
 | :--- | :--- | :--- |
 | **Signs** | Headache, dizziness, heavy sweating, cramps, nausea, fast pulse, thirst | Still unwell after **30 minutes** of cooling, **confusion**, **not sweating despite feeling hot**, temperature **40 °C or higher**, fits, or unconsciousness |
-| **Action** | Move to a cool place, lie down with legs raised, drink water or rehydration fluids, cool skin with a wet sponge and fan | **Call 999 straight away.** Cool aggressively (cold wet sheets or ice packs to neck, armpits, and groin). Put them in the recovery position if unconscious. |
+| **Action** | Move to a cool place, lie down with legs raised, drink water or rehydration fluids, cool skin with a wet sponge and fan | Call **999** straight away. Cool them fast (cold wet sheets or ice packs to neck, armpits, and groin). Put them in the recovery position if unconscious. |

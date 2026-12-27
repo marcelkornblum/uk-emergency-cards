@@ -44,5 +44,5 @@ keywords:
 - Tune a battery or wind-up radio to BBC stations for updates — see [[uk-emergency-broadcasts|Emergency Radio & Alerts]].
 
 ## 5. Medical equipment and vulnerable people
-- If anyone at home uses mains-powered medical equipment (oxygen concentrators, CPAP, stairlifts) or refrigerated medicines, call **105** for Priority Services Register support. Call **111** or **999** if backup batteries run low. See [[emergency-prescriptions-medicines|Emergency Medicines & Prescriptions]].
+- If anyone at home uses mains-powered medical equipment (oxygen machines, sleep apnoea (CPAP) machines, or stairlifts) or refrigerated medicines, call **105** for Priority Services Register support. Call **111** or **999** if backup batteries run low. See [[emergency-prescriptions-medicines|Emergency Medicines & Prescriptions]].
 - Check on elderly or vulnerable neighbours once your own home is safe.

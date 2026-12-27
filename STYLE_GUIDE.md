@@ -34,9 +34,14 @@ These rules keep every guide fast to scan, easy to follow under stress, and cons
   - Good: `See [[first-aid-lifesaving|First Aid & CPR]].`
   - Avoid: `See the First Aid card.`
 
-## 4. Structure Under Stress
+## 4. Structure & Logic Under Stress
 
 - **Front-load critical actions**: Put life-saving steps and fatal `Do not` warnings at the top of each guide and section.
+- **State conditions explicitly — never hide triggers in brackets**: A heading or step must make it unmistakable *when* to act versus *what* an action achieves.
+  - Good: `## 2. If they are unconscious and breathing normally: recovery position` or `## 2. Recovery position — when unconscious and breathing normally`.
+  - Avoid: `## 2. Recovery position (unconscious and breathing normally)` (ambiguous: reads like either a trigger or an outcome).
+- **Zero non-sequiturs or missing transitions**: Every step must follow logically from the step before it. If a step branches based on a check (for example, breathing vs not breathing), state each branch as `"If [condition], do [action]"` directly inside that step rather than jumping abruptly to a disconnected rule.
+- **No orphan list items**: Never leave a numbered step as a bare label ending in a colon with no nested content. Indent nested bullets clearly (2 or 4 spaces) and always verify the **rendered HTML**, not just raw Markdown, so nested lists never flatten into broken step numbers.
 - **Use numbered lists for steps in order**: Start each step with a capital letter and an action verb.
 - **Use bulleted lists for signs, checklists, or options**: Keep bullets short and scannable.
 - **Use short tables for thresholds and comparisons**: Ideal for hold times, radio frequencies, or `Do / Never do` rules.

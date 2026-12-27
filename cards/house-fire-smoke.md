@@ -32,7 +32,7 @@ keywords:
 5. **Never go back inside** for belongings or pets. Tell firefighters as soon as they arrive if anyone or any pet is still inside.
 6. Call **999** once you are safely outside.
 
-## 2. If your escape route is blocked (trapped in a room)
+## 2. If your escape route is blocked
 1. Go into a room with an **opening window** (facing the street if possible) and **close the door**.
 2. **Block the gap** under the door with damp towels, bedding, or cushions to keep smoke out.
 3. Call **999** and give your exact address, floor, and which room or window you are in.

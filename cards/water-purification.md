@@ -36,17 +36,19 @@ keywords:
 
 ## 2. Emergency water sources at home
 If tap pressure drops, **fill clean containers, pots, and the bath straight away** (use bath water for flushing and washing unless you disinfect it).
+
 - **Safe to drink without treatment**: Sealed bottled water, liquid from tinned fruit or vegetables, melted ice cubes.
 - **Safe after boiling or disinfection**: Covered, clean cold-water tank, or clean rainwater.
 - **Never drink**: Radiator water, hot-water cylinder water (may contain chemicals or sediment), floodwater, or water smelling of fuel or chemicals.
 
-## 3. Method A — Boiling (safest method)
+## 3. Method A — boiling (safest method)
 Boiling kills **bacteria, viruses, and parasites** (including *Cryptosporidium*).
+
 1. If the water is cloudy, let dirt settle and **filter it through a clean coffee filter, cloth, or paper towel** first.
 2. Bring the water to a **rolling boil for at least 1 minute** (3 minutes if above 2,000 metres).
 3. Let it cool naturally in a clean, covered container. Pour it back and forth between two clean containers to improve the flat taste.
 
-## 4. Method B — Unscented household bleach
+## 4. Method B — unscented household bleach
 Use **only** plain, unscented household bleach containing **sodium hypochlorite**. Check the label — **never** use thick, gel, scented, colour-safe, or added-detergent bleach.
 
 > [!WARNING] Check the exact percentage and filter cloudy water first
@@ -54,16 +56,18 @@ Use **only** plain, unscented household bleach containing **sodium hypochlorite*
 
 | Bleach strength (on label) | Per 1 litre (clear water) | Per 5 litres (clear water) | Per 20 litres (clear water) |
 | :--- | :--- | :--- | :--- |
-| **~5% sodium hypochlorite** (standard thin UK bleach) | **2 drops** (~0.1 ml) | **10 drops** (~0.5 ml) | **40 drops** (~2 ml) |
-| **~2.5% sodium hypochlorite** (dilute value bleach) | **4 drops** (~0.2 ml) | **20 drops** (~1.0 ml) | **80 drops** (~4 ml) |
-| **~8.25% sodium hypochlorite** (concentrated) | **1 drop** (~0.05 ml) | **5 drops** (~0.25 ml) | **20 drops** (~1.0 ml) |
+| **About 5% sodium hypochlorite** (standard thin UK bleach) | **2 drops** (about 0.1 ml) | **10 drops** (about 0.5 ml) | **40 drops** (about 2 ml) |
+| **About 2.5% sodium hypochlorite** (dilute value bleach) | **4 drops** (about 0.2 ml) | **20 drops** (about 1.0 ml) | **80 drops** (about 4 ml) |
+| **About 8.25% sodium hypochlorite** (concentrated) | **1 drop** (about 0.05 ml) | **5 drops** (about 0.25 ml) | **20 drops** (about 1.0 ml) |
 
-1. Stir well and **wait at least 30 minutes** before drinking.
-2. After 30 minutes, the water should have a **faint chlorine smell**. If it does not, repeat the dose once and wait another **15 minutes**.
-3. If the water is still cloudy after filtering, **double the dose** and wait **30 minutes**.
-4. **Water purification tablets** (such as Oasis or Aquatabs): Follow the exact litre ratio printed on the packet.
+1. Filter cloudy water first through a clean cloth, coffee filter, or paper towel.
+2. Add the drops from the table above (double the dose if the water is still slightly cloudy), stir well, and **wait at least 30 minutes** before drinking.
+3. Check for a **faint chlorine smell** after 30 minutes. If there is none, repeat the dose once and wait another **15 minutes**.
+
+- **Water purification tablets** (such as Oasis or Aquatabs): Follow the exact litre ratio printed on the packet instead of bleach.
 
 ## 5. Homemade oral rehydration drink (WHO recipe)
 Use for severe diarrhoea or vomiting when shop sachets (like Dioralyte) are not available:
+
 - Mix **1 litre of safe water + 6 level teaspoons of sugar + ½ level teaspoon of salt** until dissolved (it should taste **no saltier than tears** — never add extra salt).
 - Give small, frequent sips, especially to children and older adults. Call **111** (or **999** if drowsy, confused, or unable to keep fluids down).
