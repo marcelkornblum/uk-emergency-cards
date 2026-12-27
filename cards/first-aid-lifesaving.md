@@ -40,7 +40,7 @@ keywords:
    - **If breathing normally but unresponsive**: Put them in the **recovery position** below, call **999**, and keep checking their breathing.
 
 ## 2. If unconscious and breathing normally — recovery position
-![[recovery-position.svg|4-step recovery position diagram: near arm out at 90 degrees, far hand against near cheek, bend far knee and roll towards you, tilt head back gently]]
+![[recovery-position.svg|Recovery position: person lying safely on their side with top knee bent for support and head tilted back to keep the airway open]]
 
 1. Kneel beside the person. Place the **arm nearest you** out at a right angle, palm facing up.
 2. Bring their **far arm** across their chest and hold the back of their hand against the cheek nearest you.
@@ -50,7 +50,7 @@ keywords:
 - **Babies (under 1 year)**: Do not roll them on the floor. Cradle the baby in your arms with their head tilted slightly downwards so fluids can drain safely.
 
 ## 3. Adult, child and baby CPR
-![[cpr-hand-placement.svg|CPR hand placement diagram: two interlocked hands for adults, heel of one hand for children, two fingers with neutral head for babies under 1 year]]
+![[cpr-adult-chest-compression.png|Adult CPR chest compression: two interlocked hands positioned over the centre of the breastbone]]
 
 - **Adults**: Lay them flat on their back on a firm surface. Put the heel of one hand in the **centre of the chest** and interlock your other hand on top, arms straight. Push **5 to 6 cm deep** at **100 to 120 pushes per minute** (*Stayin' Alive*). Let the chest rise fully each time. **Hands-only CPR** works if you are untrained. If trained, give **30 pushes then 2 rescue breaths**.
 - **Children (1 year to puberty)**: Start with **5 rescue breaths**. Push down one-third of the chest depth using one hand. Give **15 pushes to 2 breaths** if trained in child CPR, or **30:2** if adult-trained or guided by **999**.
@@ -58,7 +58,9 @@ keywords:
 - **Defibrillator (AED)**: Turn it on as soon as it arrives and follow the voice prompts. Keep pushing on the chest except when told to stand clear.
 
 ## 4. Choking
-![[choking-baby-adult.svg|Choking first aid diagram: lean forward for 5 back blows and 5 tummy thrusts for adults and children over 1 year; face down on forearm for 5 back slaps and face up for 5 two-finger chest thrusts for babies under 1 year]]
+![[choking-adult-child.png|Tummy thrusts for choking adults and children over 1 year: stand or kneel behind them with fist placed above the belly button]]
+
+![[choking-infant.png|Choking first aid for babies under 1 year: face down along the thigh with jaw supported for 5 back blows, then face up for 5 two-finger chest thrusts]]
 
 - **If they can cough or speak**: Tell them to keep coughing.
 - **Adults and children (1 year and over) — cannot cough, speak, or breathe**:

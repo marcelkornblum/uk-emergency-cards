@@ -45,7 +45,7 @@ keywords:
 ## 4. Stopping severe bleeding
 Only treat injured people once you are in a safer place. Heavy, spurting bleeding can kill in **3 to 5 minutes**.
 
-![[tourniquet-placement.svg|Tourniquet placement diagram: place high and tight 5 to 8 cm above an arm or leg wound, never over a joint, and write down the time applied]]
+![[applying-tourniquet.svg|Tourniquet applied high and tight above a bleeding lower-leg wound, clear of the knee joint]]
 
 1. **Press hard straight onto the wound** with a dressing, clean cloth, or clothing. **Do not lift it to check.**
 2. **If the wound is deep in the groin, armpit, or base of the neck**: Push clean cloth or gauze firmly into the wound and keep pressing hard without stopping.

@@ -32,8 +32,6 @@ keywords:
 5. From **outside**, call the National Gas Emergency Service on **0800 111 999**.
 6. **Do not** go back inside or turn the gas back on until a Gas Safe engineer says it is safe.
 
-![[gas-valve-shutoff.svg|Gas Emergency Control Valve diagram: handle inline with pipe means gas ON; turn 90 degrees across the pipe for gas OFF]]
-
 ## 2. If a carbon monoxide (CO) alarm sounds
 Carbon monoxide has **no colour, smell, or taste**. Signs feel like flu without a high temperature: headache, dizziness, nausea, confusion, shortness of breath, or collapse.
 

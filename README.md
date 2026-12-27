@@ -24,6 +24,16 @@ Cards carry an integer `priority` field ordered by **UK household likelihood fir
   --mode cards
 ```
 
+## Image Attribution (Wikimedia Commons)
+
+Medical diagrams under `cards/diagrams/` are sourced from Wikimedia Commons under Creative Commons licences:
+
+- `recovery-position.svg` — Wikimedia Commons (`File:Recovery_position.svg`), CC BY-SA 3.0.
+- `cpr-adult-chest-compression.png` — BruceBlaus (`File:CPR_Adult_Chest_Compression.png`), CC BY-SA 4.0.
+- `choking-adult-child.png` — BruceBlaus (`File:Heimlich_Adult_&_Child.png`), CC BY-SA 4.0.
+- `choking-infant.png` — BruceBlaus (`File:Heimlich_Infant.png`), CC BY-SA 4.0.
+- `applying-tourniquet.svg` — Wikimedia Commons (`File:Applying_tourniquet.svg`), CC BY-SA 4.0.
+
 ## Disclaimer
 
 These cards are concise offline summaries of publicly available official UK guidance. They are provided for preparedness and educational use only and do not replace professional medical, emergency, or legal advice. Always call **999** in a life-threatening emergency.
