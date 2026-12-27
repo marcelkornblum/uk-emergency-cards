@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-labelledby="chk-title chk-desc">
+  <title id="chk-title">Choking first aid for adults, children, and babies</title>
+  <desc id="chk-desc">Top row: Adult and child over 1 year — 5 sharp back blows leaning forward, then 5 tummy thrusts above belly button. Bottom row: Baby under 1 year — never use tummy thrusts; lay face down on forearm with head lower than chest for 5 back slaps, then face up for 5 two-finger chest thrusts.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; }
+    .warn-panel { fill: #fef2f2; stroke: #b91c1c; stroke-width: 1.5; }
+    .hdr { fill: #0b1220; font: 800 14px system-ui, sans-serif; }
+    .hdr-red { fill: #991b1b; font: 800 14px system-ui, sans-serif; }
+    .sub { fill: #334155; font: 600 12px system-ui, sans-serif; }
+    .body { fill: #dbeafe; stroke: #0f4c81; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .limb { fill: none; stroke: #0f4c81; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .hi { fill: #b91c1c; stroke: #b91c1c; }
+    .arrow { fill: none; stroke: #b91c1c; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .support { fill: none; stroke: #475569; stroke-width: 8; stroke-linecap: round; }
+  </style>
+  <rect class="bg" width="680" height="440"/>
+
+  <!-- Row 1 Header -->
+  <text class="hdr" x="14" y="28">ADULTS &amp; CHILDREN (1 year and over) — Repeat 5 back blows + 5 tummy thrusts</text>
+
+  <!-- Adult Step 1: Back Blows -->
+  <rect class="panel" x="12" y="38" width="322" height="176" rx="8"/>
+  <text class="hdr" x="26" y="62">1. Lean forward: 5 sharp back blows</text>
+  <text class="sub" x="26" y="79">Heel of hand between shoulder blades</text>
+  <!-- Leaning torso -->
+  <circle class="body" cx="210" cy="112" r="15"/>
+  <line class="limb" x1="196" y1="122" x2="148" y2="152"/>
+  <line class="limb" x1="148" y1="152" x2="148" y2="198"/>
+  <!-- Strike point & arrow -->
+  <circle class="hi" cx="176" cy="130" r="6"/>
+  <line class="arrow" x1="154" y1="96" x2="171" y2="122"/>
+  <polygon fill="#b91c1c" points="174,126 164,121 172,115"/>
+  <text class="sub" x="26" y="138">Lean person</text>
+  <text class="sub" x="26" y="154">well forward</text>
+
+  <!-- Adult Step 2: Tummy Thrusts -->
+  <rect class="panel" x="346" y="38" width="322" height="176" rx="8"/>
+  <text class="hdr" x="360" y="62">2. 5 tummy thrusts (above belly button)</text>
+  <text class="sub" x="360" y="79">Stand behind, pull fist inwards &amp; upwards</text>
+  <circle class="body" cx="520" cy="104" r="15"/>
+  <rect class="body" x="504" y="122" width="32" height="68" rx="12"/>
+  <!-- Fist point above navel -->
+  <circle class="hi" cx="520" cy="156" r="7"/>
+  <!-- In & up arrow -->
+  <path class="arrow" d="M 556 166 L 532 156 L 542 138"/>
+  <polygon fill="#b91c1c" points="544,133 536,141 546,144"/>
+  <text class="sub" x="562" y="156">In &amp; up</text>
+  <text class="sub" x="360" y="158">Above navel,</text>
+  <text class="sub" x="360" y="174">below ribs</text>
+
+  <!-- Row 2 Header -->
+  <text class="hdr-red" x="14" y="242">BABIES (under 1 year) — NEVER use tummy thrusts</text>
+
+  <!-- Baby Step 1: Face down back slaps -->
+  <rect class="warn-panel" x="12" y="252" width="322" height="176" rx="8"/>
+  <text class="hdr" x="26" y="276">1. Face down: 5 firm back slaps</text>
+  <text class="sub" x="26" y="293">Head LOWER than chest; support jaw</text>
+  <!-- Rescuer forearm angled downward -->
+  <line class="support" x1="270" y1="346" x2="108" y2="386"/>
+  <!-- Baby lying face down -->
+  <circle class="body" cx="122" cy="364" r="14"/>
+  <ellipse class="body" cx="182" cy="348" rx="44" ry="15" transform="rotate(-14 182 348)"/>
+  <!-- Strike point between shoulders -->
+  <circle class="hi" cx="164" cy="342" r="6"/>
+  <line class="arrow" x1="152" y1="308" x2="162" y2="334"/>
+  <polygon fill="#b91c1c" points="164,339 156,331 166,328"/>
+  <text class="sub" x="26" y="408">Head lower than chest</text>
+
+  <!-- Baby Step 2: Face up chest thrusts -->
+  <rect class="warn-panel" x="346" y="252" width="322" height="176" rx="8"/>
+  <text class="hdr" x="360" y="276">2. Face up: 5 two-finger chest thrusts</text>
+  <text class="sub" x="360" y="293">Centre of chest, just below nipple line</text>
+  <!-- Forearm angled downward -->
+  <line class="support" x1="604" y1="346" x2="442" y2="386"/>
+  <!-- Baby lying face up -->
+  <circle class="body" cx="456" cy="364" r="14"/>
+  <ellipse class="body" cx="516" cy="348" rx="44" ry="15" transform="rotate(-14 516 348)"/>
+  <!-- Two fingers pressing -->
+  <line class="arrow" x1="504" y1="306" x2="508" y2="334"/>
+  <line class="arrow" x1="514" y1="306" x2="518" y2="334"/>
+  <circle class="hi" cx="513" cy="340" r="5"/>
+  <text class="sub" x="540" y="318">2 fingers only</text>
+  <text class="sub" x="360" y="408">Repeat 5 slaps + 5 thrusts</text>
+</svg>

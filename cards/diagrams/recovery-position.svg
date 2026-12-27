@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-labelledby="rp-title rp-desc">
+  <title id="rp-title">Recovery position in 4 steps</title>
+  <desc id="rp-desc">Four-step diagram: 1. Place near arm out at a right angle. 2. Put far hand against near cheek. 3. Bend far knee up and roll person toward you. 4. Tilt head back gently to keep airway open.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; rx: 8; }
+    .badge { fill: #0b2545; }
+    .badge-txt { fill: #ffffff; font: 800 13px system-ui, sans-serif; text-anchor: middle; }
+    .hdr { fill: #0b1220; font: 800 14px system-ui, sans-serif; }
+    .sub { fill: #334155; font: 600 12px system-ui, sans-serif; }
+    .body { fill: #dbeafe; stroke: #0f4c81; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .limb { fill: none; stroke: #0f4c81; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .limb-hi { fill: none; stroke: #b91c1c; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .arrow { fill: none; stroke: #b91c1c; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .airway { fill: none; stroke: #047857; stroke-width: 2.5; stroke-dasharray: 4 3; }
+  </style>
+  <rect class="bg" width="680" height="430"/>
+
+  <!-- Panel 1 -->
+  <rect class="panel" x="12" y="12" width="322" height="196" rx="8"/>
+  <circle class="badge" cx="34" cy="34" r="13"/>
+  <text class="badge-txt" x="34" y="39">1</text>
+  <text class="hdr" x="56" y="39">Near arm out at 90°</text>
+  <text class="sub" x="56" y="56">Palm facing up, beside their head</text>
+  <!-- Person on back (overhead) -->
+  <circle class="body" cx="105" cy="128" r="18"/>
+  <rect class="body" x="126" y="108" width="84" height="40" rx="14"/>
+  <!-- Legs straight -->
+  <line class="limb" x1="212" y1="118" x2="290" y2="118"/>
+  <line class="limb" x1="212" y1="138" x2="290" y2="138"/>
+  <!-- Far arm along side -->
+  <line class="limb" x1="138" y1="108" x2="188" y2="96"/>
+  <!-- Near arm bent 90 deg out (highlighted) -->
+  <polyline class="limb-hi" points="138,148 138,182 108,182"/>
+  <path class="arrow" d="M 156 164 Q 154 180 144 182"/>
+  <text class="sub" x="166" y="186">90° bend</text>
+
+  <!-- Panel 2 -->
+  <rect class="panel" x="346" y="12" width="322" height="196" rx="8"/>
+  <circle class="badge" cx="368" cy="34" r="13"/>
+  <text class="badge-txt" x="368" y="39">2</text>
+  <text class="hdr" x="390" y="39">Far hand against near cheek</text>
+  <text class="sub" x="390" y="56">Hold back of their hand on cheek</text>
+  <circle class="body" cx="439" cy="128" r="18"/>
+  <rect class="body" x="460" y="108" width="84" height="40" rx="14"/>
+  <line class="limb" x1="546" y1="118" x2="624" y2="118"/>
+  <line class="limb" x1="546" y1="138" x2="624" y2="138"/>
+  <polyline class="limb" points="472,148 472,182 442,182"/>
+  <!-- Far arm crossed to cheek (highlighted) -->
+  <polyline class="limb-hi" points="472,108 492,132 454,140"/>
+  <path class="arrow" d="M 488 94 Q 470 100 458 124"/>
+  <text class="sub" x="496" y="96">Across chest to cheek</text>
+
+  <!-- Panel 3 -->
+  <rect class="panel" x="12" y="222" width="322" height="196" rx="8"/>
+  <circle class="badge" cx="34" cy="244" r="13"/>
+  <text class="badge-txt" x="34" y="249">3</text>
+  <text class="hdr" x="56" y="249">Bend far knee &amp; roll towards you</text>
+  <text class="sub" x="56" y="266">Foot flat on floor; pull knee gently</text>
+  <circle class="body" cx="105" cy="342" r="18"/>
+  <rect class="body" x="126" y="322" width="84" height="40" rx="14"/>
+  <polyline class="limb" points="138,362 138,396 108,396"/>
+  <polyline class="limb" points="138,322 158,346 120,354"/>
+  <line class="limb" x1="212" y1="352" x2="290" y2="352"/>
+  <!-- Far knee bent up (highlighted) -->
+  <polyline class="limb-hi" points="212,332 246,298 278,332"/>
+  <!-- Roll arrow -->
+  <path class="arrow" d="M 246 286 Q 220 286 218 312"/>
+  <polygon fill="#b91c1c" points="218,316 213,306 223,306"/>
+  <text class="sub" x="252" y="294">Pull knee to roll</text>
+
+  <!-- Panel 4 -->
+  <rect class="panel" x="346" y="222" width="322" height="196" rx="8"/>
+  <circle class="badge" cx="368" cy="244" r="13"/>
+  <text class="badge-txt" x="368" y="249">4</text>
+  <text class="hdr" x="390" y="249">Stable on side — tilt head back</text>
+  <text class="sub" x="390" y="266">Keeps airway open; check breathing</text>
+  <!-- Person on side -->
+  <circle class="body" cx="436" cy="336" r="18"/>
+  <rect class="body" x="456" y="322" width="82" height="32" rx="14"/>
+  <!-- Bottom leg straight -->
+  <line class="limb" x1="538" y1="346" x2="624" y2="350"/>
+  <!-- Top leg bent forward for stability -->
+  <polyline class="limb-hi" points="534,334 574,370 618,370"/>
+  <!-- Hand under cheek -->
+  <polyline class="limb" points="472,334 452,354 438,350"/>
+  <!-- Airway open indicator -->
+  <path class="airway" d="M 418 334 L 392 324"/>
+  <text x="362" y="318" fill="#047857" font-family="system-ui, sans-serif" font-size="12" font-weight="800">Airway open</text>
+  <text class="sub" x="524" y="394">Top knee stops rolling</text>
+</svg>
