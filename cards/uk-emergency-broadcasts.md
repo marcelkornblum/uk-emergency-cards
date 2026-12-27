@@ -29,7 +29,7 @@ Keep a **battery or wind-up FM/AM radio** with spare batteries. During national 
 | :--- | :--- | :--- |
 | **BBC Radio 4** | **92.5 to 96.1 MHz** & **103.5 to 104.9 MHz FM** | Main national news and government emergency broadcasts |
 | **BBC Radio 2** | **88.1 to 90.2 MHz FM** | National emergency broadcast fallback |
-| **BBC Local & Nations** | **88.8 to 104.9 MHz FM** (scan band) | Local flood, power, water, and evacuation notices |
+| **BBC Local Radio (England)** | **94.0 to 104.9 MHz FM** (scan band) | Local flood, power, water, and evacuation notices |
 | **BBC Radio 5 Live** | **909 kHz / 693 kHz MW (AM)** | AM news (note: regional MW transmitters are being switched off) |
 
 > [!NOTE] Long Wave (198 kHz) closed
@@ -46,7 +46,7 @@ Keep a **battery or wind-up FM/AM radio** with spare batteries. During national 
 ## 3. Calling 999 when signal is weak
 - **Works on any network**: UK mobiles connect to **any available network** (EE, O2, Three, Vodafone) for **999** or **112** voice calls, even if your phone shows *"No Service"* or *"Emergency Calls Only"*.
 - **Emergency SMS** (for deaf, hard-of-hearing, or speech-impaired users): Pre-register in advance by texting `register` to **999**, then **reply `yes`** to the confirmation text. Note: Emergency SMS only works on your **home mobile network** (it cannot roam onto other networks).
-- **Silent Solution**: If you are in danger and cannot speak on a mobile, dial **999** and press **55** when prompted so the operator transfers you to police. Pressing `55` does **not** automatically share your GPS location — stay on the line if safe.
+- **Silent Solution**: If you are in danger and cannot speak on a mobile, dial **999**, wait for the automated police prompt (about **20 seconds**), and press **55** when prompted so the operator transfers you to police. Pressing `55` does **not** automatically share your GPS location — stay on the line if safe.
 
 ## 4. Save battery and reach family
 - Listen to news on the hour, then switch the radio off between bulletins to save batteries.

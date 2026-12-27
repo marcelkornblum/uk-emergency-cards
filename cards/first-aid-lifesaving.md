@@ -91,7 +91,7 @@ keywords:
 ## 7. Severe allergic reaction (anaphylaxis)
 Signs: Swollen tongue or throat, wheezing or trouble breathing, dizziness or collapse, widespread rash.
 
-1. Inject their **adrenaline pen** (EpiPen or Jext) straight away into the **outer middle of the thigh** (it can go through clothing) and hold firmly for **3 seconds** (or as printed on the pen).
+1. Inject their **adrenaline pen** straight away into the **outer middle of the thigh** (it can go through clothing) and hold firmly: **EpiPen for 3 seconds**, **Jext for 10 seconds** (or as printed on the pen).
 2. Call **999** and say *"anaphylaxis"*.
 3. **Lay the person flat** with their legs raised (**on their left side if pregnant**). Let them sit up slightly only if they are struggling to breathe. **Never let them stand or walk suddenly.**
 4. Give a **second pen after 5 minutes into the opposite thigh** if they are no better or getting worse.

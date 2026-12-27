@@ -31,7 +31,7 @@ keywords:
 
 ## 2. Fallen power lines
 > [!CAUTION] Stay clear of fallen cables
-> Treat every fallen or low-hanging cable as **live**. Keep yourself, children, and pets at least **10 metres away**, warn others, and call **999** or **105**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if the car catches fire).
+> Treat every fallen or low-hanging cable as **live**. Keep yourself, children, and pets at least **10 metres away**, warn others, and call **999** or **105**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if the car catches fire — land with **both feet together** and shuffle or hop at least **10 metres** clear without striding).
 
 ## 3. Safe lighting and heating
 - Use **LED torches, head-torches, or battery lanterns**. Avoid candles if you can — they are a major cause of house fires during power cuts.

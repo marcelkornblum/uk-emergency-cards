@@ -26,7 +26,7 @@ keywords:
 ## 1. Storms and high winds
 - **Stay indoors** during peak gusts and keep away from windows and conservatories.
 - **Before the storm arrives**: Secure loose garden furniture, trampolines, bins, and ladders. Park cars away from large trees, walls, and fences. Close and latch internal doors and loft hatches.
-- **Avoid travel** unless essential. If you must drive, watch for fallen branches, exposed bridges, motorways, and high-sided vehicles. **Never** drive near fallen power lines — stay at least **10 metres clear** and call **105** or **999**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if it catches fire).
+- **Avoid travel** unless essential. If you must drive, watch for fallen branches, exposed bridges, motorways, and high-sided vehicles. **Never** drive near fallen power lines — stay at least **10 metres clear** and call **105** or **999**. **If a power line falls on your car, stay inside** and call **999** (only jump clear without touching car and ground together if it catches fire — land with **both feet together** and shuffle or hop at least **10 metres** clear without striding).
 - **After the storm**: **Do not** climb onto wet roofs or touch damaged chimneys, loose tiles, or hanging branches. Wait for daylight and qualified tradespeople.
 
 ---

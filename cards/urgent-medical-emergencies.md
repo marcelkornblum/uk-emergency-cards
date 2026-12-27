@@ -42,7 +42,7 @@ keywords:
 Signs: Reliever inhaler is not helping, too breathless to speak full sentences, wheezing, tight chest, blue lips.
 
 1. Sit the person **upright** (never lay them down) and help them stay calm.
-2. **Blue reliever inhaler**: Shake and give **1 puff** every **30 to 60 seconds**, up to **10 puffs** (use a spacer if they have one). *(If they use a MART or AIR combination inhaler instead of a blue reliever, follow their personal asthma action plan or call **999** if struggling.)*
+2. **Blue reliever inhaler**: Shake and give **1 puff** every **30 to 60 seconds**, up to **10 puffs** (use a spacer if they have one). **MART or AIR combination inhaler**: give **1 puff every 1 to 3 minutes, up to 6 puffs** (following their asthma action plan; call **999** if no better after 6 puffs).
 3. Call **999** if they do not have their inhaler, feel worse at any point, or do not improve after **10 puffs**.
 4. If the ambulance takes longer than **10 minutes** and they are still struggling, repeat **1 puff every 30 to 60 seconds (up to 10 more puffs)**.
 

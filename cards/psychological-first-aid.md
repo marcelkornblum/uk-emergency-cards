@@ -10,6 +10,7 @@ emergency_numbers:
   - "111 — NHS Urgent Mental Health Helpline (select option 2, 24/7)"
   - "116 123 — Samaritans (free 24/7 listening support)"
   - "85258 — Text SHOUT for free 24/7 confidential crisis text support"
+  - "0800 1111 — Childline (free 24/7 support for under-19s)"
   - "999 — Immediate risk of self-harm or harm to others"
 summary: "Practical steps to calm and support distressed adults and children during and after an emergency."
 keywords:
@@ -42,9 +43,7 @@ You do not need medical training to give practical, calm support during a crisis
 ### 2. LISTEN
 - Approach calmly, give your name, and ask what they need right now.
 - **Listen without pushing them to talk** about what happened (forcing people to relive trauma can make it worse).
-- Speak slowly and offer simple calming exercises if they are panicking or breathing fast:
-  - **Box breathing**: Breathe in for 4 seconds, hold for 4, breathe out for 4, hold for 4.
-  - **5-4-3-2-1 grounding**: Name 5 things you can see, 4 you can feel, 3 you can hear, 2 you can smell, and 1 you can taste.
+- Speak slowly and guide them through the **box breathing** or **5-4-3-2-1 grounding** steps at the top of this page if they are panicking or breathing fast.
 - Offer practical comfort: a warm drink, a blanket, a quiet space, or a phone charger.
 
 ### 3. LINK

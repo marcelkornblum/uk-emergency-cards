@@ -43,7 +43,7 @@ keywords:
 - When armed police arrive, keep your hands visible, obey instructions straight away, and make no sudden movements.
 
 ## 4. Stopping severe bleeding
-Only treat injured people once you are in a safer place. Heavy, spurting bleeding can kill in **3 to 5 minutes**.
+Only treat injured people once you are in a safer place. Heavy, spurting bleeding can kill in **3 to 5 minutes** — call **999** (or ask someone else to call) while treating.
 
 ![[applying-tourniquet.svg|Tourniquet applied high and tight above a bleeding lower-leg wound, clear of the knee joint]]
 
@@ -58,10 +58,10 @@ Only treat injured people once you are in a safer place. Heavy, spurting bleedin
 4. **Keep the person warm**: Lay them flat, put insulation between them and cold ground, and cover them with coats or a foil blanket to reduce shock.
 
 ## 5. If several people are hurt — who to help first (triage)
-- **Not breathing** after opening the airway (tilt head back, lift chin, check for 10 seconds): Move on straight away if others need life-saving help.
+- **Walking and talking**: Direct them to a safe area first and ask them to help press on others' wounds.
 - **Life-threatening bleeding**: Stop the bleeding first (pressure, wound packing, or tourniquet).
 - **Unconscious but breathing**: Put them in the recovery position to protect their airway.
-- **Walking and talking**: Direct them to a safe area and ask them to help press on others' wounds.
+- **Not breathing** after opening the airway (tilt head back, lift chin, check for 10 seconds): Move on straight away if others need life-saving help.
 
 > [!IMPORTANT] Related information
 > For CPR, choking, burns, and everyday first aid, see [[first-aid-lifesaving|First Aid & CPR]].

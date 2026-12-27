@@ -58,11 +58,11 @@ Use **only** plain, unscented household bleach containing **sodium hypochlorite*
 | :--- | :--- | :--- | :--- |
 | **About 5% sodium hypochlorite** (standard thin UK bleach) | **2 drops** (about 0.1 ml) | **10 drops** (about 0.5 ml) | **40 drops** (about 2 ml) |
 | **About 2.5% sodium hypochlorite** (dilute value bleach) | **4 drops** (about 0.2 ml) | **20 drops** (about 1.0 ml) | **80 drops** (about 4 ml) |
-| **About 8.25% sodium hypochlorite** (concentrated) | **2 drops** (about 0.1 ml) | **6 drops** (about 0.3 ml) | **20 drops** (about 1.0 ml) |
+| **About 8.25% sodium hypochlorite** (concentrated) | **2 drops** (about 0.1 ml) | **8 drops** (about 0.4 ml) | **25 drops** (about 1.25 ml) |
 
 1. Filter cloudy water first through a clean cloth, coffee filter, or paper towel.
 2. Add the drops from the table above (double the dose if the water is still slightly cloudy), stir well, and **wait at least 30 minutes** before drinking.
-3. Check for a **faint chlorine smell** after 30 minutes. If there is none, repeat the dose once and wait another **15 minutes**.
+3. Check for a **faint chlorine smell** after 30 minutes. If there is none, repeat the dose once and wait another **15 minutes**. If it **still** has no faint chlorine smell after the second wait, **throw the water away** and find another source.
 
 - **Water purification tablets** (such as Oasis or Aquatabs): Follow the exact litre ratio printed on the packet instead of bleach.
 
